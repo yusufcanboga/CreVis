@@ -1,0 +1,293 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -51.744344196955694,
+            75.77283877336556
+          ],
+          [
+            -33.92636608112866,
+            75.60144041422396
+          ],
+          [
+            -15.900668139950312,
+            75.37626746159664
+          ],
+          [
+            2.339398772889524,
+            75.08430843898704
+          ],
+          [
+            20.798387831379955,
+            74.7091550549313
+          ],
+          [
+            39.477698771499036,
+            74.22992453715167
+          ],
+          [
+            58.374880881406,
+            73.61969700837363
+          ],
+          [
+            77.48348162365738,
+            72.84313925813044
+          ],
+          [
+            96.79382157017005,
+            71.85268259368151
+          ],
+          [
+            116.29532435893782,
+            70.58195611697316
+          ],
+          [
+            135.98156304365375,
+            68.93356611571997
+          ],
+          [
+            155.8607005127078,
+            66.75386481357813
+          ],
+          [
+            175.97940020709717,
+            63.772511567025354
+          ],
+          [
+            178.72708965029574,
+            60.61546162757523
+          ],
+          [
+            180.0,
+            59.08311637122526
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "parabola_sampled_boundary_candidate",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "interval_minutes": 60,
+        "duration_hours": 12,
+        "samples_per_section": 21,
+        "section_count": 13,
+        "experimental": true,
+        "canonical": false,
+        "segment_index": 0,
+        "segment_count": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            59.08311637122526
+          ],
+          [
+            -178.65036720819865,
+            57.4584116881251
+          ],
+          [
+            -176.1529703683861,
+            54.30136174867497
+          ],
+          [
+            -173.78071983026655,
+            51.144311809224845
+          ],
+          [
+            -171.53361559384,
+            47.98726186977472
+          ],
+          [
+            -169.41165765910648,
+            44.830211930324595
+          ],
+          [
+            -167.4148460260659,
+            41.67316199087447
+          ],
+          [
+            -165.54318069471833,
+            38.51611205142434
+          ],
+          [
+            -163.79666166506388,
+            35.35906211197421
+          ],
+          [
+            -162.17528893710232,
+            32.202012172524086
+          ],
+          [
+            -160.67906251083377,
+            29.044962233073957
+          ],
+          [
+            -159.30798238625835,
+            25.887912293623835
+          ],
+          [
+            -158.0620485633758,
+            22.730862354173702
+          ],
+          [
+            -156.94126104218628,
+            19.57381241472358
+          ],
+          [
+            -155.94561982268982,
+            16.41676247527345
+          ],
+          [
+            -155.07512490488637,
+            13.259712535823322
+          ],
+          [
+            -154.32977628877586,
+            10.1026625963732
+          ],
+          [
+            -153.70957397435836,
+            6.945612656923068
+          ],
+          [
+            -153.214517961634,
+            3.7885627174729457
+          ],
+          [
+            -152.8446082506025,
+            0.6315127780228136
+          ],
+          [
+            -166.20623881814294,
+            -5.48181399676722
+          ],
+          [
+            -179.8311066540075,
+            -10.501521073769474
+          ],
+          [
+            -180.0,
+            -10.55344114462485
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "parabola_sampled_boundary_candidate",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "interval_minutes": 60,
+        "duration_hours": 12,
+        "samples_per_section": 21,
+        "section_count": 13,
+        "experimental": true,
+        "canonical": false,
+        "segment_index": 1,
+        "segment_count": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            180.0,
+            -10.55344114462485
+          ],
+          [
+            166.37001613035847,
+            -14.74348027322877
+          ],
+          [
+            152.44567903458363,
+            -18.396933397808937
+          ],
+          [
+            138.42546772896924,
+            -21.5873117999957
+          ],
+          [
+            124.32884998142617,
+            -24.40329909415751
+          ],
+          [
+            110.16937575154003,
+            -26.910455617526715
+          ],
+          [
+            95.95689292090242,
+            -29.15885170996503
+          ],
+          [
+            81.69880927356479,
+            -31.187690066508747
+          ],
+          [
+            67.40085759420901,
+            -33.028274046190354
+          ],
+          [
+            53.06758172452612,
+            -34.70600277967258
+          ],
+          [
+            38.70265619933224,
+            -36.24176171052962
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "parabola_sampled_boundary_candidate",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "interval_minutes": 60,
+        "duration_hours": 12,
+        "samples_per_section": 21,
+        "section_count": 13,
+        "experimental": true,
+        "canonical": false,
+        "segment_index": 2,
+        "segment_count": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.17528893710232,
+          32.202012172524086
+        ]
+      },
+      "properties": {
+        "geometry_role": "first_visibility_marker",
+        "source": "dense_legacy_sections",
+        "section_index": 0,
+        "time_utc": "2016-02-09T04:27:26.299655Z"
+      }
+    }
+  ],
+  "properties": {
+    "section_count": 13,
+    "mode": "parabola-sampled-boundary",
+    "interval_minutes": 60,
+    "duration_hours": 12,
+    "samples_per_section": 21,
+    "boundary_feature_count": 3,
+    "first_visibility_marker_feature_count": 1,
+    "total_feature_count": 4,
+    "longitude_convention": "legacy-as-east",
+    "experimental": true,
+    "canonical": false
+  }
+}

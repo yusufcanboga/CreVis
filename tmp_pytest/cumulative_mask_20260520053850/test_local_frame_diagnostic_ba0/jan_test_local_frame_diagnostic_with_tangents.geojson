@@ -1,0 +1,996 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.568889861866637,
+          63.749820109987176
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 0,
+        "branch": "upper_lat2",
+        "raw_lon": 4.568889861866637,
+        "lat": 63.749820109987176,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.568889861866637,
+          63.749820109987176
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 0,
+        "branch": "upper_lat2",
+        "raw_lon": 4.568889861866637,
+        "lat": 63.749820109987176,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": 4.568889861866637,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 0,
+        "branch": "center_lat0",
+        "raw_lon": 40.78741926335408,
+        "lat": 35.22830184936898,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 0,
+        "branch": "center_lat0",
+        "raw_lon": 40.78741926335408,
+        "lat": 35.22830184936898,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": 40.78741926335408,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.412315397391126,
+          6.706783588750782
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 0,
+        "branch": "lower_lat1",
+        "raw_lon": 54.412315397391126,
+        "lat": 6.706783588750782,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.412315397391126,
+          6.706783588750782
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 0,
+        "branch": "lower_lat1",
+        "raw_lon": 54.412315397391126,
+        "lat": 6.706783588750782,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": 54.412315397391126,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.655516242862632,
+          64.95601225104835
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 1,
+        "branch": "upper_lat2",
+        "raw_lon": -14.655516242862632,
+        "lat": 64.95601225104835,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.655516242862632,
+          64.95601225104835
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 1,
+        "branch": "upper_lat2",
+        "raw_lon": -14.655516242862632,
+        "lat": 64.95601225104835,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": -14.655516242862632,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.176065095368813,
+          32.91451540955672
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 1,
+        "branch": "center_lat0",
+        "raw_lon": 27.176065095368813,
+        "lat": 32.91451540955672,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.176065095368813,
+          32.91451540955672
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 1,
+        "branch": "center_lat0",
+        "raw_lon": 27.176065095368813,
+        "lat": 32.91451540955672,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": 27.176065095368813,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.78192491967326,
+          0.873018568065098
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 1,
+        "branch": "lower_lat1",
+        "raw_lon": 41.78192491967326,
+        "lat": 0.873018568065098,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.78192491967326,
+          0.873018568065098
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 1,
+        "branch": "lower_lat1",
+        "raw_lon": 41.78192491967326,
+        "lat": 0.873018568065098,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": 41.78192491967326,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -33.24468558381932,
+          65.81714909030599
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 2,
+        "branch": "upper_lat2",
+        "raw_lon": -33.24468558381932,
+        "lat": 65.81714909030599,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -33.24468558381932,
+          65.81714909030599
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 2,
+        "branch": "upper_lat2",
+        "raw_lon": -33.24468558381932,
+        "lat": 65.81714909030599,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": -33.24468558381932,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3599612860815,
+          30.832994564343863
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 2,
+        "branch": "center_lat0",
+        "raw_lon": 13.3599612860815,
+        "lat": 30.832994564343863,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3599612860815,
+          30.832994564343863
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 2,
+        "branch": "center_lat0",
+        "raw_lon": 13.3599612860815,
+        "lat": 30.832994564343863,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": 13.3599612860815,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.82240791541028,
+          -4.151159961618262
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 2,
+        "branch": "lower_lat1",
+        "raw_lon": 28.82240791541028,
+        "lat": -4.151159961618262,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.82240791541028,
+          -4.151159961618262
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 2,
+        "branch": "lower_lat1",
+        "raw_lon": 28.82240791541028,
+        "lat": -4.151159961618262,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": 28.82240791541028,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.34392311801514,
+          66.45497892077607
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 3,
+        "branch": "upper_lat2",
+        "raw_lon": -51.34392311801514,
+        "lat": 66.45497892077607,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.34392311801514,
+          66.45497892077607
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 3,
+        "branch": "upper_lat2",
+        "raw_lon": -51.34392311801514,
+        "lat": 66.45497892077607,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": -51.34392311801514,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6181614202082528,
+          28.95532106538672
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 3,
+        "branch": "center_lat0",
+        "raw_lon": -0.6181614202082528,
+        "lat": 28.95532106538672,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6181614202082528,
+          28.95532106538672
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 3,
+        "branch": "center_lat0",
+        "raw_lon": -0.6181614202082528,
+        "lat": 28.95532106538672,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": -0.6181614202082528,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.634678181311301,
+          -8.544336790002633
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 3,
+        "branch": "lower_lat1",
+        "raw_lon": 15.634678181311301,
+        "lat": -8.544336790002633,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "raw_normalized",
+        "local_lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.634678181311301,
+          -8.544336790002633
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_point",
+        "section_index": 3,
+        "branch": "lower_lat1",
+        "raw_lon": 15.634678181311301,
+        "lat": -8.544336790002633,
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "frame": "local_unwrapped",
+        "local_lon": 15.634678181311301,
+        "reference_lon": 40.78741926335408,
+        "local_frame_reference": "center0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            -14.655516242862632,
+            64.95601225104835
+          ],
+          [
+            -33.24468558381932,
+            65.81714909030599
+          ],
+          [
+            -51.34392311801514,
+            66.45497892077607
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_polyline",
+        "frame": "raw_normalized",
+        "branch": "upper_lat2",
+        "local_frame_reference": "center0",
+        "max_adjacent_lon_jump_raw": 19.22440610472927,
+        "max_adjacent_lon_jump_local": 19.22440610472927,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            -14.655516242862632,
+            64.95601225104835
+          ],
+          [
+            -33.24468558381932,
+            65.81714909030599
+          ],
+          [
+            -51.34392311801514,
+            66.45497892077607
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_polyline",
+        "frame": "local_unwrapped",
+        "branch": "upper_lat2",
+        "local_frame_reference": "center0",
+        "max_adjacent_lon_jump_raw": 19.22440610472927,
+        "max_adjacent_lon_jump_local": 19.22440610472927,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            27.176065095368813,
+            32.91451540955672
+          ],
+          [
+            13.3599612860815,
+            30.832994564343863
+          ],
+          [
+            -0.6181614202082528,
+            28.95532106538672
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_polyline",
+        "frame": "raw_normalized",
+        "branch": "center_lat0",
+        "local_frame_reference": "center0",
+        "max_adjacent_lon_jump_raw": 13.978122706289753,
+        "max_adjacent_lon_jump_local": 13.978122706289753,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            27.176065095368813,
+            32.91451540955672
+          ],
+          [
+            13.3599612860815,
+            30.832994564343863
+          ],
+          [
+            -0.6181614202082528,
+            28.95532106538672
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_polyline",
+        "frame": "local_unwrapped",
+        "branch": "center_lat0",
+        "local_frame_reference": "center0",
+        "max_adjacent_lon_jump_raw": 13.978122706289753,
+        "max_adjacent_lon_jump_local": 13.978122706289753,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            54.412315397391126,
+            6.706783588750782
+          ],
+          [
+            41.78192491967326,
+            0.873018568065098
+          ],
+          [
+            28.82240791541028,
+            -4.151159961618262
+          ],
+          [
+            15.634678181311301,
+            -8.544336790002633
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_polyline",
+        "frame": "raw_normalized",
+        "branch": "lower_lat1",
+        "local_frame_reference": "center0",
+        "max_adjacent_lon_jump_raw": 13.18772973409898,
+        "max_adjacent_lon_jump_local": 13.18772973409898,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            54.412315397391126,
+            6.706783588750782
+          ],
+          [
+            41.78192491967326,
+            0.873018568065098
+          ],
+          [
+            28.82240791541028,
+            -4.151159961618262
+          ],
+          [
+            15.634678181311301,
+            -8.544336790002633
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_polyline",
+        "frame": "local_unwrapped",
+        "branch": "lower_lat1",
+        "local_frame_reference": "center0",
+        "max_adjacent_lon_jump_raw": 13.18772973409898,
+        "max_adjacent_lon_jump_local": 13.18772973409898,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            42.37025910324965,
+            61.37805818132655
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_tangent",
+        "frame": "raw_normalized",
+        "branch": "upper_lat2",
+        "section_index": 0,
+        "local_frame_reference": "center0",
+        "tangent_dx": 19.22440610472927,
+        "tangent_dy": -1.2061921410611731,
+        "tangent_length": 37.875701593100835,
+        "max_adjacent_lon_jump_raw": 19.22440610472927,
+        "max_adjacent_lon_jump_local": 19.22440610472927,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            42.37025910324965,
+            61.37805818132655
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_tangent",
+        "frame": "local_unwrapped",
+        "branch": "upper_lat2",
+        "section_index": 0,
+        "local_frame_reference": "center0",
+        "tangent_dx": 19.22440610472927,
+        "tangent_dy": -1.2061921410611731,
+        "tangent_length": 37.875701593100835,
+        "max_adjacent_lon_jump_raw": 19.22440610472927,
+        "max_adjacent_lon_jump_local": 19.22440610472927,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            78.12746628857076,
+            41.57571544265489
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_tangent",
+        "frame": "raw_normalized",
+        "branch": "center_lat0",
+        "section_index": 0,
+        "local_frame_reference": "center0",
+        "tangent_dx": 13.611354167985269,
+        "tangent_dy": 2.3137864398122616,
+        "tangent_length": 37.875701593100835,
+        "max_adjacent_lon_jump_raw": 13.978122706289753,
+        "max_adjacent_lon_jump_local": 13.978122706289753,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            78.12746628857076,
+            41.57571544265489
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_tangent",
+        "frame": "local_unwrapped",
+        "branch": "center_lat0",
+        "section_index": 0,
+        "local_frame_reference": "center0",
+        "tangent_dx": 13.611354167985269,
+        "tangent_dy": 2.3137864398122616,
+        "tangent_length": 37.875701593100835,
+        "max_adjacent_lon_jump_raw": 13.978122706289753,
+        "max_adjacent_lon_jump_local": 13.978122706289753,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            54.412315397391126,
+            6.706783588750782
+          ],
+          [
+            88.79740262088319,
+            22.58867729833296
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_tangent",
+        "frame": "raw_normalized",
+        "branch": "lower_lat1",
+        "section_index": 0,
+        "local_frame_reference": "center0",
+        "tangent_dx": 12.630390477717867,
+        "tangent_dy": 5.833765020685684,
+        "tangent_length": 37.875701593100835,
+        "max_adjacent_lon_jump_raw": 13.18772973409898,
+        "max_adjacent_lon_jump_local": 13.18772973409898,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            54.412315397391126,
+            6.706783588750782
+          ],
+          [
+            88.79740262088319,
+            22.58867729833296
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "local_frame_diagnostic_tangent",
+        "frame": "local_unwrapped",
+        "branch": "lower_lat1",
+        "section_index": 0,
+        "local_frame_reference": "center0",
+        "tangent_dx": 12.630390477717867,
+        "tangent_dy": 5.833765020685684,
+        "tangent_length": 37.875701593100835,
+        "max_adjacent_lon_jump_raw": 13.18772973409898,
+        "max_adjacent_lon_jump_local": 13.18772973409898,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "first_visibility_marker",
+        "source": "dense_legacy_sections",
+        "section_index": 0,
+        "time_utc": "2016-01-10T14:21:28.310662Z"
+      }
+    }
+  ],
+  "properties": {
+    "section_count": 13,
+    "diagnostic_section_count": 4,
+    "mode": "local-frame-diagnostic",
+    "interval_minutes": 60,
+    "duration_hours": 12,
+    "local_frame_reference": "center0",
+    "point_feature_count": 24,
+    "polyline_feature_count": 6,
+    "tangent_feature_count": 6,
+    "first_visibility_marker_feature_count": 1,
+    "total_feature_count": 37,
+    "raw_max_adjacent_lon_jump": {
+      "upper_lat2": 19.22440610472927,
+      "center_lat0": 13.978122706289753,
+      "lower_lat1": 13.18772973409898
+    },
+    "local_max_adjacent_lon_jump": {
+      "upper_lat2": 19.22440610472927,
+      "center_lat0": 13.978122706289753,
+      "lower_lat1": 13.18772973409898
+    },
+    "include_local_frame_tangents": true,
+    "longitude_convention": "legacy-as-east",
+    "experimental": true,
+    "canonical": false
+  }
+}

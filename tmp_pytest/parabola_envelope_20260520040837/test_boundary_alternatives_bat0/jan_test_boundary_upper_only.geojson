@@ -1,0 +1,130 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            -14.655516242862632,
+            64.95601225104835
+          ],
+          [
+            -33.24468558381932,
+            65.81714909030599
+          ],
+          [
+            -51.34392311801514,
+            66.45497892077607
+          ],
+          [
+            -69.05104302624477,
+            66.94004143955162
+          ],
+          [
+            -86.43686382853537,
+            67.31643475007995
+          ],
+          [
+            -103.55502775657294,
+            67.6132302264201
+          ],
+          [
+            -120.44740270457794,
+            67.85036494711619
+          ],
+          [
+            -137.14736478518284,
+            68.04193870318218
+          ],
+          [
+            -153.6819442598877,
+            68.19817341000086
+          ],
+          [
+            -170.0733062689029,
+            68.32663342525542
+          ],
+          [
+            -180.0,
+            68.39155293214857
+          ]
+        ]
+      },
+      "properties": {
+        "boundary_construction": "upper-only",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "interval_minutes": 60,
+        "duration_hours": 12,
+        "section_count": 13,
+        "geometry_role": "boundary_construction_candidate",
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            180.0,
+            68.39155293214857
+          ],
+          [
+            173.6601892518795,
+            68.43301461100287
+          ],
+          [
+            157.50320606212472,
+            68.52167050222918
+          ]
+        ]
+      },
+      "properties": {
+        "boundary_construction": "upper-only",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "interval_minutes": 60,
+        "duration_hours": 12,
+        "section_count": 13,
+        "geometry_role": "boundary_construction_candidate",
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "first_visibility_marker",
+        "source": "dense_legacy_sections",
+        "section_index": 0,
+        "time_utc": "2016-01-10T14:21:28.310662Z"
+      }
+    }
+  ],
+  "properties": {
+    "section_count": 13,
+    "mode": "boundary-alternatives",
+    "boundary_construction": "upper-only",
+    "interval_minutes": 60,
+    "duration_hours": 12,
+    "boundary_construction_feature_count": 2,
+    "first_visibility_marker_feature_count": 1,
+    "total_feature_count": 3,
+    "longitude_convention": "legacy-as-east"
+  }
+}

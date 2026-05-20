@@ -1,0 +1,103 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            27.176065095368813,
+            32.91451540955672
+          ],
+          [
+            13.3599612860815,
+            30.832994564343863
+          ],
+          [
+            -0.6181614202082528,
+            28.95532106538672
+          ],
+          [
+            -14.726885429935464,
+            27.256722340554717
+          ],
+          [
+            -28.94254965496799,
+            25.715706170164587
+          ],
+          [
+            -43.24696605292877,
+            24.31366929385076
+          ],
+          [
+            -57.6259057592066,
+            23.034518869690448
+          ],
+          [
+            -72.068064535686,
+            21.864325674838547
+          ],
+          [
+            -86.56433890537386,
+            20.791016333571832
+          ],
+          [
+            -101.10731015201935,
+            19.80410548089558
+          ],
+          [
+            -115.69086719613921,
+            18.894465520620432
+          ],
+          [
+            -130.30992705367015,
+            18.05413019422837
+          ]
+        ]
+      },
+      "properties": {
+        "boundary_construction": "center-only",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "interval_minutes": 60,
+        "duration_hours": 12,
+        "section_count": 13,
+        "geometry_role": "boundary_construction_candidate",
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "first_visibility_marker",
+        "source": "dense_legacy_sections",
+        "section_index": 0,
+        "time_utc": "2016-01-10T14:21:28.310662Z"
+      }
+    }
+  ],
+  "properties": {
+    "section_count": 13,
+    "mode": "boundary-alternatives",
+    "boundary_construction": "center-only",
+    "interval_minutes": 60,
+    "duration_hours": 12,
+    "boundary_construction_feature_count": 1,
+    "first_visibility_marker_feature_count": 1,
+    "total_feature_count": 2,
+    "longitude_convention": "legacy-as-east"
+  }
+}

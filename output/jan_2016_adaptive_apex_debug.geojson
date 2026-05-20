@@ -1,0 +1,2555 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.568889861866637,
+          63.749820109987176
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 0,
+        "offset_minutes": 0,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 0,
+        "offset_minutes": 0,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.412315397391126,
+          6.706783588750782
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 0,
+        "offset_minutes": 0,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.242167571198934,
+          63.77377782693493
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 1,
+        "offset_minutes": 1,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T14:22:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.56253515409787,
+          35.18766581465255
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 1,
+        "offset_minutes": 1,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T14:22:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.205350858301415,
+          6.601553802370166
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 1,
+        "offset_minutes": 1,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T14:22:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.9156831704164006,
+          63.79758152445612
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 2,
+        "offset_minutes": 2,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T14:23:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.33757848030598,
+          35.14710302739939
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 2,
+        "offset_minutes": 2,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T14:23:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.99824708830107,
+          6.496624530342653
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 2,
+        "offset_minutes": 2,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T14:23:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.589435239903821,
+          63.82123263458834
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 3,
+        "offset_minutes": 3,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T14:24:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.11254956413336,
+          35.10661332904785
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 3,
+        "offset_minutes": 3,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T14:24:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.79100526194827,
+          6.391994023507365
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 3,
+        "offset_minutes": 3,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T14:24:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.937643187402614,
+          63.86808272739802
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 4,
+        "offset_minutes": 5,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T14:26:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.66227628140791,
+          35.025852566776145
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 4,
+        "offset_minutes": 5,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T14:26:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.37611205974429,
+          6.1836224061542655
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 4,
+        "offset_minutes": 5,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T14:26:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.9616938561990764,
+          63.93724820005876
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 5,
+        "offset_minutes": 8,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T14:29:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.98633230164228,
+          34.905255645695505
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 5,
+        "offset_minutes": 8,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T14:29:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.75276514845899,
+          5.873263091332248
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 5,
+        "offset_minutes": 8,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T14:29:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.3396601318991088,
+          64.04965346435117
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 6,
+        "offset_minutes": 13,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T14:34:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.858356291089535,
+          34.70570158916423
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 6,
+        "offset_minutes": 13,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T14:34:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.71124137933168,
+          5.3617497139772885
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 6,
+        "offset_minutes": 13,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T14:34:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.244121228329277,
+          64.22238663412203
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 7,
+        "offset_minutes": 21,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T14:42:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.05003059758894,
+          34.390118135726304
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 7,
+        "offset_minutes": 21,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T14:42:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.038296129196,
+          4.557849637330575
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 7,
+        "offset_minutes": 21,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T14:42:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.134665982292745,
+          64.40689557331727
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 8,
+        "offset_minutes": 30,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T14:51:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.01058463151844,
+          34.040448447586684
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 8,
+        "offset_minutes": 30,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T14:51:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.147194673628974,
+          3.6740013218560894
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 8,
+        "offset_minutes": 30,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T14:51:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.916192383491875,
+          64.69331154142692
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 9,
+        "offset_minutes": 45,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T15:06:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.600086216545947,
+          33.46999244449347
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 9,
+        "offset_minutes": 45,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T15:06:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.97573310342284,
+          2.246673347560022
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 9,
+        "offset_minutes": 45,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T15:06:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.655516242862632,
+          64.95601225104835
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 10,
+        "offset_minutes": 60,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.176065095368813,
+          32.91451540955672
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 10,
+        "offset_minutes": 60,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.78192491967326,
+          0.873018568065098
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 10,
+        "offset_minutes": 60,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -33.24468558381932,
+          65.81714909030599
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 11,
+        "offset_minutes": 120,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3599612860815,
+          30.832994564343863
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 11,
+        "offset_minutes": 120,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.82240791541028,
+          -4.151159961618262
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 11,
+        "offset_minutes": 120,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.34392311801514,
+          66.45497892077607
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 12,
+        "offset_minutes": 180,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6181614202082528,
+          28.95532106538672
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 12,
+        "offset_minutes": 180,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.634678181311301,
+          -8.544336790002633
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 12,
+        "offset_minutes": 180,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.05104302624477,
+          66.94004143955162
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 13,
+        "offset_minutes": 240,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.726885429935464,
+          27.256722340554717
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 13,
+        "offset_minutes": 240,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2781949598602296,
+          -12.426596758442187
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 13,
+        "offset_minutes": 240,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.43686382853537,
+          67.31643475007995
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 14,
+        "offset_minutes": 300,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T19:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -28.94254965496799,
+          25.715706170164587
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 14,
+        "offset_minutes": 300,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T19:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.208984451935976,
+          -15.885022409750773
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 14,
+        "offset_minutes": 300,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T19:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.55502775657294,
+          67.6132302264201
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 15,
+        "offset_minutes": 360,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T20:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.24696605292877,
+          24.31366929385076
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 15,
+        "offset_minutes": 360,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T20:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.80102443689043,
+          -18.985891638718577
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 15,
+        "offset_minutes": 360,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T20:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.44740270457794,
+          67.85036494711619
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 16,
+        "offset_minutes": 420,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T21:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.6259057592066,
+          23.034518869690448
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 16,
+        "offset_minutes": 420,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T21:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.47959081634542,
+          -21.781327207735295
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 16,
+        "offset_minutes": 420,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T21:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.14736478518284,
+          68.04193870318218
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 17,
+        "offset_minutes": 480,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T22:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.068064535686,
+          21.864325674838547
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 17,
+        "offset_minutes": 480,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T22:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.23120924451388,
+          -24.31328735350509
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 17,
+        "offset_minutes": 480,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T22:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.6819442598877,
+          68.19817341000086
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 18,
+        "offset_minutes": 540,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-10T23:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.56433890537386,
+          20.791016333571832
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 18,
+        "offset_minutes": 540,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-10T23:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.04568987613408,
+          -26.616140742857198
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 18,
+        "offset_minutes": 540,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-10T23:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.0733062689029,
+          68.32663342525542
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 19,
+        "offset_minutes": 600,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-11T00:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.10731015201935,
+          19.80410548089558
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 19,
+        "offset_minutes": 600,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-11T00:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.91514096984207,
+          -28.71842246346426
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 19,
+        "offset_minutes": 600,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-11T00:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.6601892518795,
+          68.43301461100287
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 20,
+        "offset_minutes": 660,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.69086719613921,
+          18.894465520620432
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 20,
+        "offset_minutes": 660,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.8333236190382,
+          -30.64408356976201
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 20,
+        "offset_minutes": 660,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          157.50320606212472,
+          68.52167050222918
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 21,
+        "offset_minutes": 720,
+        "branch": "upper_lat2",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -130.30992705367015,
+          18.05413019422837
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 21,
+        "offset_minutes": 720,
+        "branch": "center_lat0",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.79521586496116,
+          -32.41341011377244
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_section_point",
+        "section_index": 21,
+        "offset_minutes": 720,
+        "branch": "lower_lat1",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            4.242167571198934,
+            63.77377782693493
+          ],
+          [
+            3.9156831704164006,
+            63.79758152445612
+          ],
+          [
+            3.589435239903821,
+            63.82123263458834
+          ],
+          [
+            2.937643187402614,
+            63.86808272739802
+          ],
+          [
+            1.9616938561990764,
+            63.93724820005876
+          ],
+          [
+            0.3396601318991088,
+            64.04965346435117
+          ],
+          [
+            -2.244121228329277,
+            64.22238663412203
+          ],
+          [
+            -5.134665982292745,
+            64.40689557331727
+          ],
+          [
+            -9.916192383491875,
+            64.69331154142692
+          ],
+          [
+            -14.655516242862632,
+            64.95601225104835
+          ],
+          [
+            -33.24468558381932,
+            65.81714909030599
+          ],
+          [
+            -51.34392311801514,
+            66.45497892077607
+          ],
+          [
+            -69.05104302624477,
+            66.94004143955162
+          ],
+          [
+            -86.43686382853537,
+            67.31643475007995
+          ],
+          [
+            -103.55502775657294,
+            67.6132302264201
+          ],
+          [
+            -120.44740270457794,
+            67.85036494711619
+          ],
+          [
+            -137.14736478518284,
+            68.04193870318218
+          ],
+          [
+            -153.6819442598877,
+            68.19817341000086
+          ],
+          [
+            -170.0733062689029,
+            68.32663342525542
+          ],
+          [
+            -180.0,
+            68.39155293214857
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_trajectory",
+        "branch": "upper_lat2",
+        "source": "adaptive_apex_sections",
+        "duration_hours": 12,
+        "regular_interval_minutes": 60,
+        "apex_minutes": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          8,
+          13,
+          21,
+          30,
+          45,
+          60,
+          120,
+          180,
+          240,
+          300,
+          360,
+          420,
+          480,
+          540,
+          600,
+          660,
+          720
+        ],
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            180.0,
+            68.39155293214857
+          ],
+          [
+            173.6601892518795,
+            68.43301461100287
+          ],
+          [
+            157.50320606212472,
+            68.52167050222918
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_trajectory",
+        "branch": "upper_lat2",
+        "source": "adaptive_apex_sections",
+        "duration_hours": 12,
+        "regular_interval_minutes": 60,
+        "apex_minutes": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          8,
+          13,
+          21,
+          30,
+          45,
+          60,
+          120,
+          180,
+          240,
+          300,
+          360,
+          420,
+          480,
+          540,
+          600,
+          660,
+          720
+        ],
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            40.56253515409787,
+            35.18766581465255
+          ],
+          [
+            40.33757848030598,
+            35.14710302739939
+          ],
+          [
+            40.11254956413336,
+            35.10661332904785
+          ],
+          [
+            39.66227628140791,
+            35.025852566776145
+          ],
+          [
+            38.98633230164228,
+            34.905255645695505
+          ],
+          [
+            37.858356291089535,
+            34.70570158916423
+          ],
+          [
+            36.05003059758894,
+            34.390118135726304
+          ],
+          [
+            34.01058463151844,
+            34.040448447586684
+          ],
+          [
+            30.600086216545947,
+            33.46999244449347
+          ],
+          [
+            27.176065095368813,
+            32.91451540955672
+          ],
+          [
+            13.3599612860815,
+            30.832994564343863
+          ],
+          [
+            -0.6181614202082528,
+            28.95532106538672
+          ],
+          [
+            -14.726885429935464,
+            27.256722340554717
+          ],
+          [
+            -28.94254965496799,
+            25.715706170164587
+          ],
+          [
+            -43.24696605292877,
+            24.31366929385076
+          ],
+          [
+            -57.6259057592066,
+            23.034518869690448
+          ],
+          [
+            -72.068064535686,
+            21.864325674838547
+          ],
+          [
+            -86.56433890537386,
+            20.791016333571832
+          ],
+          [
+            -101.10731015201935,
+            19.80410548089558
+          ],
+          [
+            -115.69086719613921,
+            18.894465520620432
+          ],
+          [
+            -130.30992705367015,
+            18.05413019422837
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_trajectory",
+        "branch": "center_lat0",
+        "source": "adaptive_apex_sections",
+        "duration_hours": 12,
+        "regular_interval_minutes": 60,
+        "apex_minutes": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          8,
+          13,
+          21,
+          30,
+          45,
+          60,
+          120,
+          180,
+          240,
+          300,
+          360,
+          420,
+          480,
+          540,
+          600,
+          660,
+          720
+        ],
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            54.412315397391126,
+            6.706783588750782
+          ],
+          [
+            54.205350858301415,
+            6.601553802370166
+          ],
+          [
+            53.99824708830107,
+            6.496624530342653
+          ],
+          [
+            53.79100526194827,
+            6.391994023507365
+          ],
+          [
+            53.37611205974429,
+            6.1836224061542655
+          ],
+          [
+            52.75276514845899,
+            5.873263091332248
+          ],
+          [
+            51.71124137933168,
+            5.3617497139772885
+          ],
+          [
+            50.038296129196,
+            4.557849637330575
+          ],
+          [
+            48.147194673628974,
+            3.6740013218560894
+          ],
+          [
+            44.97573310342284,
+            2.246673347560022
+          ],
+          [
+            41.78192491967326,
+            0.873018568065098
+          ],
+          [
+            28.82240791541028,
+            -4.151159961618262
+          ],
+          [
+            15.634678181311301,
+            -8.544336790002633
+          ],
+          [
+            2.2781949598602296,
+            -12.426596758442187
+          ],
+          [
+            -11.208984451935976,
+            -15.885022409750773
+          ],
+          [
+            -24.80102443689043,
+            -18.985891638718577
+          ],
+          [
+            -38.47959081634542,
+            -21.781327207735295
+          ],
+          [
+            -52.23120924451388,
+            -24.31328735350509
+          ],
+          [
+            -66.04568987613408,
+            -26.616140742857198
+          ],
+          [
+            -79.91514096984207,
+            -28.71842246346426
+          ],
+          [
+            -93.8333236190382,
+            -30.64408356976201
+          ],
+          [
+            -107.79521586496116,
+            -32.41341011377244
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_trajectory",
+        "branch": "lower_lat1",
+        "source": "adaptive_apex_sections",
+        "duration_hours": 12,
+        "regular_interval_minutes": 60,
+        "apex_minutes": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          8,
+          13,
+          21,
+          30,
+          45,
+          60,
+          120,
+          180,
+          240,
+          300,
+          360,
+          420,
+          480,
+          540,
+          600,
+          660,
+          720
+        ],
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            54.412315397391126,
+            6.706783588750782
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 0,
+        "offset_minutes": 0,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.242167571198934,
+            63.77377782693493
+          ],
+          [
+            40.56253515409787,
+            35.18766581465255
+          ],
+          [
+            54.205350858301415,
+            6.601553802370166
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 1,
+        "offset_minutes": 1,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T14:22:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.9156831704164006,
+            63.79758152445612
+          ],
+          [
+            40.33757848030598,
+            35.14710302739939
+          ],
+          [
+            53.99824708830107,
+            6.496624530342653
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 2,
+        "offset_minutes": 2,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T14:23:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.589435239903821,
+            63.82123263458834
+          ],
+          [
+            40.11254956413336,
+            35.10661332904785
+          ],
+          [
+            53.79100526194827,
+            6.391994023507365
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 3,
+        "offset_minutes": 3,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T14:24:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.937643187402614,
+            63.86808272739802
+          ],
+          [
+            39.66227628140791,
+            35.025852566776145
+          ],
+          [
+            53.37611205974429,
+            6.1836224061542655
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 4,
+        "offset_minutes": 5,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T14:26:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.9616938561990764,
+            63.93724820005876
+          ],
+          [
+            38.98633230164228,
+            34.905255645695505
+          ],
+          [
+            52.75276514845899,
+            5.873263091332248
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 5,
+        "offset_minutes": 8,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T14:29:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.3396601318991088,
+            64.04965346435117
+          ],
+          [
+            37.858356291089535,
+            34.70570158916423
+          ],
+          [
+            51.71124137933168,
+            5.3617497139772885
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 6,
+        "offset_minutes": 13,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T14:34:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.244121228329277,
+            64.22238663412203
+          ],
+          [
+            36.05003059758894,
+            34.390118135726304
+          ],
+          [
+            50.038296129196,
+            4.557849637330575
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 7,
+        "offset_minutes": 21,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T14:42:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.134665982292745,
+            64.40689557331727
+          ],
+          [
+            34.01058463151844,
+            34.040448447586684
+          ],
+          [
+            48.147194673628974,
+            3.6740013218560894
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 8,
+        "offset_minutes": 30,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T14:51:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -9.916192383491875,
+            64.69331154142692
+          ],
+          [
+            30.600086216545947,
+            33.46999244449347
+          ],
+          [
+            44.97573310342284,
+            2.246673347560022
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 9,
+        "offset_minutes": 45,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T15:06:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -14.655516242862632,
+            64.95601225104835
+          ],
+          [
+            27.176065095368813,
+            32.91451540955672
+          ],
+          [
+            41.78192491967326,
+            0.873018568065098
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 10,
+        "offset_minutes": 60,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -33.24468558381932,
+            65.81714909030599
+          ],
+          [
+            13.3599612860815,
+            30.832994564343863
+          ],
+          [
+            28.82240791541028,
+            -4.151159961618262
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 11,
+        "offset_minutes": 120,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -51.34392311801514,
+            66.45497892077607
+          ],
+          [
+            -0.6181614202082528,
+            28.95532106538672
+          ],
+          [
+            15.634678181311301,
+            -8.544336790002633
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 12,
+        "offset_minutes": 180,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -69.05104302624477,
+            66.94004143955162
+          ],
+          [
+            -14.726885429935464,
+            27.256722340554717
+          ],
+          [
+            2.2781949598602296,
+            -12.426596758442187
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 13,
+        "offset_minutes": 240,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -86.43686382853537,
+            67.31643475007995
+          ],
+          [
+            -28.94254965496799,
+            25.715706170164587
+          ],
+          [
+            -11.208984451935976,
+            -15.885022409750773
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 14,
+        "offset_minutes": 300,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T19:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -103.55502775657294,
+            67.6132302264201
+          ],
+          [
+            -43.24696605292877,
+            24.31366929385076
+          ],
+          [
+            -24.80102443689043,
+            -18.985891638718577
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 15,
+        "offset_minutes": 360,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T20:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -120.44740270457794,
+            67.85036494711619
+          ],
+          [
+            -57.6259057592066,
+            23.034518869690448
+          ],
+          [
+            -38.47959081634542,
+            -21.781327207735295
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 16,
+        "offset_minutes": 420,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T21:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -137.14736478518284,
+            68.04193870318218
+          ],
+          [
+            -72.068064535686,
+            21.864325674838547
+          ],
+          [
+            -52.23120924451388,
+            -24.31328735350509
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 17,
+        "offset_minutes": 480,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T22:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -153.6819442598877,
+            68.19817341000086
+          ],
+          [
+            -86.56433890537386,
+            20.791016333571832
+          ],
+          [
+            -66.04568987613408,
+            -26.616140742857198
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 18,
+        "offset_minutes": 540,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-10T23:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -170.0733062689029,
+            68.32663342525542
+          ],
+          [
+            -101.10731015201935,
+            19.80410548089558
+          ],
+          [
+            -79.91514096984207,
+            -28.71842246346426
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 19,
+        "offset_minutes": 600,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-11T00:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.6601892518795,
+            68.43301461100287
+          ],
+          [
+            180.0,
+            63.98758329696741
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 20,
+        "offset_minutes": 660,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            63.98758329696741
+          ],
+          [
+            -115.69086719613921,
+            18.894465520620432
+          ],
+          [
+            -93.8333236190382,
+            -30.64408356976201
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 20,
+        "offset_minutes": 660,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            157.50320606212472,
+            68.52167050222918
+          ],
+          [
+            180.0,
+            52.79363154076913
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 21,
+        "offset_minutes": 720,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            52.79363154076913
+          ],
+          [
+            -130.30992705367015,
+            18.05413019422837
+          ],
+          [
+            -107.79521586496116,
+            -32.41341011377244
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "adaptive_apex_triplet",
+        "section_index": 21,
+        "offset_minutes": 720,
+        "path": "upper_center_lower",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "source": "adaptive_apex_sections",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "first_visibility_marker",
+        "source": "adaptive_apex_sections",
+        "section_index": 0,
+        "time_utc": "2016-01-10T14:21:28.310662Z"
+      }
+    }
+  ],
+  "properties": {
+    "section_count": 22,
+    "mode": "adaptive-apex-debug",
+    "duration_hours": 12,
+    "regular_interval_minutes": 60,
+    "apex_minutes": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      13,
+      21,
+      30,
+      45,
+      60,
+      120,
+      180,
+      240,
+      300,
+      360,
+      420,
+      480,
+      540,
+      600,
+      660,
+      720
+    ],
+    "point_feature_count": 66,
+    "trajectory_feature_count": 4,
+    "triplet_feature_count": 24,
+    "first_visibility_marker_feature_count": 1,
+    "total_feature_count": 95,
+    "longitude_convention": "legacy-as-east",
+    "experimental": true,
+    "canonical": false
+  }
+}

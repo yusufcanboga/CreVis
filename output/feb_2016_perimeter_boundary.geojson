@@ -1,0 +1,168 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -105.50854346763299,
+            75.93792438997077
+          ],
+          [
+            -180.0,
+            76.10438519603073
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "boundary_perimeter_candidate",
+        "source": "legacy_sections",
+        "section_count": 6,
+        "construction": "upper_reversed__section0_nose__lower_forward",
+        "segment_index": 0,
+        "segment_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            180.0,
+            76.10438519603073
+          ],
+          [
+            172.27498755457015,
+            76.12164773670787
+          ],
+          [
+            78.84085707844514,
+            75.95518615143467
+          ],
+          [
+            -29.313252480493645,
+            74.5043753059218
+          ],
+          [
+            -145.04697791787862,
+            68.01517951263257
+          ],
+          [
+            -175.97940020709711,
+            63.772511567025354
+          ],
+          [
+            -180.0,
+            57.962004032239314
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "boundary_perimeter_candidate",
+        "source": "legacy_sections",
+        "section_count": 6,
+        "construction": "upper_reversed__section0_nose__lower_forward",
+        "segment_index": 1,
+        "segment_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            180.0,
+            57.962004032239314
+          ],
+          [
+            162.17528893710232,
+            32.202012172524086
+          ],
+          [
+            152.8446082506025,
+            0.6315127780228136
+          ],
+          [
+            173.57475769790722,
+            -8.317446366506173
+          ],
+          [
+            180.0,
+            -9.835897752647332
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "boundary_perimeter_candidate",
+        "source": "legacy_sections",
+        "section_count": 6,
+        "construction": "upper_reversed__section0_nose__lower_forward",
+        "segment_index": 2,
+        "segment_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            -9.835897752647332
+          ],
+          [
+            -102.4623980903325,
+            -28.16004391900242
+          ],
+          [
+            -16.486735396867232,
+            -38.37186269714162
+          ],
+          [
+            70.42360543669673,
+            -44.65185840753533
+          ],
+          [
+            157.93112129681276,
+            -48.897574837754654
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "boundary_perimeter_candidate",
+        "source": "legacy_sections",
+        "section_count": 6,
+        "construction": "upper_reversed__section0_nose__lower_forward",
+        "segment_index": 3,
+        "segment_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          162.17528893710232,
+          32.202012172524086
+        ]
+      },
+      "properties": {
+        "geometry_role": "first_visibility_marker",
+        "source": "legacy_sections",
+        "section_index": 0,
+        "time_utc": "2016-02-09T04:27:26.299655Z"
+      }
+    }
+  ],
+  "properties": {
+    "section_count": 6,
+    "mode": "perimeter-boundary",
+    "perimeter_boundary_feature_count": 4,
+    "first_visibility_marker_feature_count": 1,
+    "total_feature_count": 5
+  }
+}

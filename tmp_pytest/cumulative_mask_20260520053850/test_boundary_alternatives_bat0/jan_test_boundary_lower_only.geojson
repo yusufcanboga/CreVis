@@ -1,0 +1,103 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            54.412315397391126,
+            6.706783588750782
+          ],
+          [
+            41.78192491967326,
+            0.873018568065098
+          ],
+          [
+            28.82240791541028,
+            -4.151159961618262
+          ],
+          [
+            15.634678181311301,
+            -8.544336790002633
+          ],
+          [
+            2.2781949598602296,
+            -12.426596758442187
+          ],
+          [
+            -11.208984451935976,
+            -15.885022409750773
+          ],
+          [
+            -24.80102443689043,
+            -18.985891638718577
+          ],
+          [
+            -38.47959081634542,
+            -21.781327207735295
+          ],
+          [
+            -52.23120924451388,
+            -24.31328735350509
+          ],
+          [
+            -66.04568987613408,
+            -26.616140742857198
+          ],
+          [
+            -79.91514096984207,
+            -28.71842246346426
+          ],
+          [
+            -93.8333236190382,
+            -30.64408356976201
+          ],
+          [
+            -107.79521586496116,
+            -32.41341011377244
+          ]
+        ]
+      },
+      "properties": {
+        "boundary_construction": "lower-only",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "interval_minutes": 60,
+        "duration_hours": 12,
+        "section_count": 13,
+        "geometry_role": "boundary_construction_candidate",
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "first_visibility_marker",
+        "source": "dense_legacy_sections",
+        "section_index": 0,
+        "time_utc": "2016-01-10T14:21:28.310662Z"
+      }
+    }
+  ],
+  "properties": {
+    "section_count": 13,
+    "mode": "boundary-alternatives",
+    "boundary_construction": "lower-only",
+    "interval_minutes": 60,
+    "duration_hours": 12,
+    "boundary_construction_feature_count": 1,
+    "first_visibility_marker_feature_count": 1,
+    "total_feature_count": 2,
+    "longitude_convention": "legacy-as-east"
+  }
+}

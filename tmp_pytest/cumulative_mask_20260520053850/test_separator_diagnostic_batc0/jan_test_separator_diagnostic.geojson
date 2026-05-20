@@ -1,0 +1,4211 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.568889861866637,
+          63.749820109987176
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 0,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "upper_delta_lat_from_best": 28.521518260618194,
+        "lower_delta_lat_from_best": 28.5215182606182,
+        "upper_lower_span": 57.043036521236395,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 0,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "upper_delta_lat_from_best": 28.521518260618194,
+        "lower_delta_lat_from_best": 28.5215182606182,
+        "upper_lower_span": 57.043036521236395,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.412315397391126,
+          6.706783588750782
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 0,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "upper_delta_lat_from_best": 28.521518260618194,
+        "lower_delta_lat_from_best": 28.5215182606182,
+        "upper_lower_span": 57.043036521236395,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.655516242862632,
+          64.95601225104835
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 1,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "upper_delta_lat_from_best": 32.04149684149163,
+        "lower_delta_lat_from_best": 32.04149684149162,
+        "upper_lower_span": 64.08299368298326,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.176065095368813,
+          32.91451540955672
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 1,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "upper_delta_lat_from_best": 32.04149684149163,
+        "lower_delta_lat_from_best": 32.04149684149162,
+        "upper_lower_span": 64.08299368298326,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.78192491967326,
+          0.873018568065098
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 1,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "upper_delta_lat_from_best": 32.04149684149163,
+        "lower_delta_lat_from_best": 32.04149684149162,
+        "upper_lower_span": 64.08299368298326,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -33.24468558381932,
+          65.81714909030599
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 2,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "upper_delta_lat_from_best": 34.984154525962126,
+        "lower_delta_lat_from_best": 34.984154525962126,
+        "upper_lower_span": 69.96830905192425,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3599612860815,
+          30.832994564343863
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 2,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "upper_delta_lat_from_best": 34.984154525962126,
+        "lower_delta_lat_from_best": 34.984154525962126,
+        "upper_lower_span": 69.96830905192425,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.82240791541028,
+          -4.151159961618262
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 2,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "upper_delta_lat_from_best": 34.984154525962126,
+        "lower_delta_lat_from_best": 34.984154525962126,
+        "upper_lower_span": 69.96830905192425,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.34392311801514,
+          66.45497892077607
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 3,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "upper_delta_lat_from_best": 37.49965785538935,
+        "lower_delta_lat_from_best": 37.49965785538935,
+        "upper_lower_span": 74.9993157107787,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6181614202082528,
+          28.95532106538672
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 3,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "upper_delta_lat_from_best": 37.49965785538935,
+        "lower_delta_lat_from_best": 37.49965785538935,
+        "upper_lower_span": 74.9993157107787,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.634678181311301,
+          -8.544336790002633
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 3,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "upper_delta_lat_from_best": 37.49965785538935,
+        "lower_delta_lat_from_best": 37.49965785538935,
+        "upper_lower_span": 74.9993157107787,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.05104302624477,
+          66.94004143955162
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 4,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "upper_delta_lat_from_best": 39.683319098996904,
+        "lower_delta_lat_from_best": 39.683319098996904,
+        "upper_lower_span": 79.36663819799381,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.726885429935464,
+          27.256722340554717
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 4,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "upper_delta_lat_from_best": 39.683319098996904,
+        "lower_delta_lat_from_best": 39.683319098996904,
+        "upper_lower_span": 79.36663819799381,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2781949598602296,
+          -12.426596758442187
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 4,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "upper_delta_lat_from_best": 39.683319098996904,
+        "lower_delta_lat_from_best": 39.683319098996904,
+        "upper_lower_span": 79.36663819799381,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.43686382853537,
+          67.31643475007995
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 5,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T19:21:28.310662Z",
+        "upper_delta_lat_from_best": 41.60072857991536,
+        "lower_delta_lat_from_best": 41.60072857991536,
+        "upper_lower_span": 83.20145715983072,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -28.94254965496799,
+          25.715706170164587
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 5,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T19:21:28.310662Z",
+        "upper_delta_lat_from_best": 41.60072857991536,
+        "lower_delta_lat_from_best": 41.60072857991536,
+        "upper_lower_span": 83.20145715983072,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.208984451935976,
+          -15.885022409750773
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 5,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T19:21:28.310662Z",
+        "upper_delta_lat_from_best": 41.60072857991536,
+        "lower_delta_lat_from_best": 41.60072857991536,
+        "upper_lower_span": 83.20145715983072,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.55502775657294,
+          67.6132302264201
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 6,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T20:21:28.310662Z",
+        "upper_delta_lat_from_best": 43.299560932569335,
+        "lower_delta_lat_from_best": 43.299560932569335,
+        "upper_lower_span": 86.59912186513867,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.24696605292877,
+          24.31366929385076
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 6,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T20:21:28.310662Z",
+        "upper_delta_lat_from_best": 43.299560932569335,
+        "lower_delta_lat_from_best": 43.299560932569335,
+        "upper_lower_span": 86.59912186513867,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.80102443689043,
+          -18.985891638718577
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 6,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T20:21:28.310662Z",
+        "upper_delta_lat_from_best": 43.299560932569335,
+        "lower_delta_lat_from_best": 43.299560932569335,
+        "upper_lower_span": 86.59912186513867,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.44740270457794,
+          67.85036494711619
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 7,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T21:21:28.310662Z",
+        "upper_delta_lat_from_best": 44.815846077425746,
+        "lower_delta_lat_from_best": 44.815846077425746,
+        "upper_lower_span": 89.63169215485149,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.6259057592066,
+          23.034518869690448
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 7,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T21:21:28.310662Z",
+        "upper_delta_lat_from_best": 44.815846077425746,
+        "lower_delta_lat_from_best": 44.815846077425746,
+        "upper_lower_span": 89.63169215485149,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.47959081634542,
+          -21.781327207735295
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 7,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T21:21:28.310662Z",
+        "upper_delta_lat_from_best": 44.815846077425746,
+        "lower_delta_lat_from_best": 44.815846077425746,
+        "upper_lower_span": 89.63169215485149,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.14736478518284,
+          68.04193870318218
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 8,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T22:21:28.310662Z",
+        "upper_delta_lat_from_best": 46.177613028343636,
+        "lower_delta_lat_from_best": 46.177613028343636,
+        "upper_lower_span": 92.35522605668727,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.068064535686,
+          21.864325674838547
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 8,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T22:21:28.310662Z",
+        "upper_delta_lat_from_best": 46.177613028343636,
+        "lower_delta_lat_from_best": 46.177613028343636,
+        "upper_lower_span": 92.35522605668727,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.23120924451388,
+          -24.31328735350509
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 8,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T22:21:28.310662Z",
+        "upper_delta_lat_from_best": 46.177613028343636,
+        "lower_delta_lat_from_best": 46.177613028343636,
+        "upper_lower_span": 92.35522605668727,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.6819442598877,
+          68.19817341000086
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 9,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-10T23:21:28.310662Z",
+        "upper_delta_lat_from_best": 47.40715707642903,
+        "lower_delta_lat_from_best": 47.40715707642903,
+        "upper_lower_span": 94.81431415285806,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.56433890537386,
+          20.791016333571832
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 9,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-10T23:21:28.310662Z",
+        "upper_delta_lat_from_best": 47.40715707642903,
+        "lower_delta_lat_from_best": 47.40715707642903,
+        "upper_lower_span": 94.81431415285806,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.04568987613408,
+          -26.616140742857198
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 9,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-10T23:21:28.310662Z",
+        "upper_delta_lat_from_best": 47.40715707642903,
+        "lower_delta_lat_from_best": 47.40715707642903,
+        "upper_lower_span": 94.81431415285806,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.0733062689029,
+          68.32663342525542
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 10,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-11T00:21:28.310662Z",
+        "upper_delta_lat_from_best": 48.522527944359844,
+        "lower_delta_lat_from_best": 48.52252794435984,
+        "upper_lower_span": 97.04505588871969,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.10731015201935,
+          19.80410548089558
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 10,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-11T00:21:28.310662Z",
+        "upper_delta_lat_from_best": 48.522527944359844,
+        "lower_delta_lat_from_best": 48.52252794435984,
+        "upper_lower_span": 97.04505588871969,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.91514096984207,
+          -28.71842246346426
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 10,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-11T00:21:28.310662Z",
+        "upper_delta_lat_from_best": 48.522527944359844,
+        "lower_delta_lat_from_best": 48.52252794435984,
+        "upper_lower_span": 97.04505588871969,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.6601892518795,
+          68.43301461100287
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 11,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "upper_delta_lat_from_best": 49.538549090382446,
+        "lower_delta_lat_from_best": 49.538549090382446,
+        "upper_lower_span": 99.07709818076489,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.69086719613921,
+          18.894465520620432
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 11,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "upper_delta_lat_from_best": 49.538549090382446,
+        "lower_delta_lat_from_best": 49.538549090382446,
+        "upper_lower_span": 99.07709818076489,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.8333236190382,
+          -30.64408356976201
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 11,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "upper_delta_lat_from_best": 49.538549090382446,
+        "lower_delta_lat_from_best": 49.538549090382446,
+        "upper_lower_span": 99.07709818076489,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          157.50320606212472,
+          68.52167050222918
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 12,
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "upper_delta_lat_from_best": 50.467540308000814,
+        "lower_delta_lat_from_best": 50.467540308000814,
+        "upper_lower_span": 100.93508061600163,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -130.30992705367015,
+          18.05413019422837
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 12,
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "upper_delta_lat_from_best": 50.467540308000814,
+        "lower_delta_lat_from_best": 50.467540308000814,
+        "upper_lower_span": 100.93508061600163,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.79521586496116,
+          -32.41341011377244
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_point",
+        "section_index": 12,
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "upper_delta_lat_from_best": 50.467540308000814,
+        "lower_delta_lat_from_best": 50.467540308000814,
+        "upper_lower_span": 100.93508061600163,
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            -14.655516242862632,
+            64.95601225104835
+          ],
+          [
+            -33.24468558381932,
+            65.81714909030599
+          ],
+          [
+            -51.34392311801514,
+            66.45497892077607
+          ],
+          [
+            -69.05104302624477,
+            66.94004143955162
+          ],
+          [
+            -86.43686382853537,
+            67.31643475007995
+          ],
+          [
+            -103.55502775657294,
+            67.6132302264201
+          ],
+          [
+            -120.44740270457794,
+            67.85036494711619
+          ],
+          [
+            -137.14736478518284,
+            68.04193870318218
+          ],
+          [
+            -153.6819442598877,
+            68.19817341000086
+          ],
+          [
+            -170.0733062689029,
+            68.32663342525542
+          ],
+          [
+            -180.0,
+            68.39155293214857
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_trajectory",
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            180.0,
+            68.39155293214857
+          ],
+          [
+            173.6601892518795,
+            68.43301461100287
+          ],
+          [
+            157.50320606212472,
+            68.52167050222918
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_trajectory",
+        "branch": "upper_lat2",
+        "interpreted_role": "upper_visibility_limit",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            27.176065095368813,
+            32.91451540955672
+          ],
+          [
+            13.3599612860815,
+            30.832994564343863
+          ],
+          [
+            -0.6181614202082528,
+            28.95532106538672
+          ],
+          [
+            -14.726885429935464,
+            27.256722340554717
+          ],
+          [
+            -28.94254965496799,
+            25.715706170164587
+          ],
+          [
+            -43.24696605292877,
+            24.31366929385076
+          ],
+          [
+            -57.6259057592066,
+            23.034518869690448
+          ],
+          [
+            -72.068064535686,
+            21.864325674838547
+          ],
+          [
+            -86.56433890537386,
+            20.791016333571832
+          ],
+          [
+            -101.10731015201935,
+            19.80410548089558
+          ],
+          [
+            -115.69086719613921,
+            18.894465520620432
+          ],
+          [
+            -130.30992705367015,
+            18.05413019422837
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_trajectory",
+        "branch": "best_lat0",
+        "interpreted_role": "best_visibility_point",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            54.412315397391126,
+            6.706783588750782
+          ],
+          [
+            41.78192491967326,
+            0.873018568065098
+          ],
+          [
+            28.82240791541028,
+            -4.151159961618262
+          ],
+          [
+            15.634678181311301,
+            -8.544336790002633
+          ],
+          [
+            2.2781949598602296,
+            -12.426596758442187
+          ],
+          [
+            -11.208984451935976,
+            -15.885022409750773
+          ],
+          [
+            -24.80102443689043,
+            -18.985891638718577
+          ],
+          [
+            -38.47959081634542,
+            -21.781327207735295
+          ],
+          [
+            -52.23120924451388,
+            -24.31328735350509
+          ],
+          [
+            -66.04568987613408,
+            -26.616140742857198
+          ],
+          [
+            -79.91514096984207,
+            -28.71842246346426
+          ],
+          [
+            -93.8333236190382,
+            -30.64408356976201
+          ],
+          [
+            -107.79521586496116,
+            -32.41341011377244
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_trajectory",
+        "branch": "lower_lat1",
+        "interpreted_role": "lower_visibility_limit",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            54.412315397391126,
+            6.706783588750782
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 0,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -14.655516242862632,
+            64.95601225104835
+          ],
+          [
+            27.176065095368813,
+            32.91451540955672
+          ],
+          [
+            41.78192491967326,
+            0.873018568065098
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 1,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -33.24468558381932,
+            65.81714909030599
+          ],
+          [
+            13.3599612860815,
+            30.832994564343863
+          ],
+          [
+            28.82240791541028,
+            -4.151159961618262
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 2,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -51.34392311801514,
+            66.45497892077607
+          ],
+          [
+            -0.6181614202082528,
+            28.95532106538672
+          ],
+          [
+            15.634678181311301,
+            -8.544336790002633
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 3,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -69.05104302624477,
+            66.94004143955162
+          ],
+          [
+            -14.726885429935464,
+            27.256722340554717
+          ],
+          [
+            2.2781949598602296,
+            -12.426596758442187
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 4,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -86.43686382853537,
+            67.31643475007995
+          ],
+          [
+            -28.94254965496799,
+            25.715706170164587
+          ],
+          [
+            -11.208984451935976,
+            -15.885022409750773
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 5,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T19:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -103.55502775657294,
+            67.6132302264201
+          ],
+          [
+            -43.24696605292877,
+            24.31366929385076
+          ],
+          [
+            -24.80102443689043,
+            -18.985891638718577
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 6,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T20:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -120.44740270457794,
+            67.85036494711619
+          ],
+          [
+            -57.6259057592066,
+            23.034518869690448
+          ],
+          [
+            -38.47959081634542,
+            -21.781327207735295
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 7,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T21:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -137.14736478518284,
+            68.04193870318218
+          ],
+          [
+            -72.068064535686,
+            21.864325674838547
+          ],
+          [
+            -52.23120924451388,
+            -24.31328735350509
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 8,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T22:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -153.6819442598877,
+            68.19817341000086
+          ],
+          [
+            -86.56433890537386,
+            20.791016333571832
+          ],
+          [
+            -66.04568987613408,
+            -26.616140742857198
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 9,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-10T23:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -170.0733062689029,
+            68.32663342525542
+          ],
+          [
+            -101.10731015201935,
+            19.80410548089558
+          ],
+          [
+            -79.91514096984207,
+            -28.71842246346426
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 10,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-11T00:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.6601892518795,
+            68.43301461100287
+          ],
+          [
+            180.0,
+            63.98758329696741
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 11,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            63.98758329696741
+          ],
+          [
+            -115.69086719613921,
+            18.894465520620432
+          ],
+          [
+            -93.8333236190382,
+            -30.64408356976201
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 11,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            157.50320606212472,
+            68.52167050222918
+          ],
+          [
+            180.0,
+            52.79363154076913
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 12,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            52.79363154076913
+          ],
+          [
+            -130.30992705367015,
+            18.05413019422837
+          ],
+          [
+            -107.79521586496116,
+            -32.41341011377244
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_diagnostic_triplet",
+        "section_index": 12,
+        "path": "upper_best_lower",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            54.412315397391126,
+            6.706783588750782
+          ],
+          [
+            53.731070590689285,
+            8.132859501781692
+          ],
+          [
+            53.049825783987416,
+            9.558935414812602
+          ],
+          [
+            52.368580977285575,
+            10.985011327843512
+          ],
+          [
+            51.687336170583706,
+            12.411087240874423
+          ],
+          [
+            51.006091363881865,
+            13.837163153905333
+          ],
+          [
+            50.324846557180024,
+            15.263239066936244
+          ],
+          [
+            49.643601750478155,
+            16.68931497996715
+          ],
+          [
+            48.962356943776314,
+            18.115390892998064
+          ],
+          [
+            48.281112137074444,
+            19.54146680602897
+          ],
+          [
+            47.599867330372604,
+            20.96754271905988
+          ],
+          [
+            46.91862252367076,
+            22.393618632090796
+          ],
+          [
+            46.23737771696889,
+            23.819694545121703
+          ],
+          [
+            45.55613291026705,
+            25.245770458152613
+          ],
+          [
+            44.87488810356518,
+            26.67184637118352
+          ],
+          [
+            44.19364329686334,
+            28.097922284214434
+          ],
+          [
+            43.5123984901615,
+            29.523998197245344
+          ],
+          [
+            42.83115368345963,
+            30.95007411027625
+          ],
+          [
+            42.14990887675779,
+            32.37615002330716
+          ],
+          [
+            41.46866407005592,
+            33.802225936338075
+          ],
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            38.976492793279704,
+            36.65437776239989
+          ],
+          [
+            37.165566323205326,
+            38.0804536754308
+          ],
+          [
+            35.35463985313095,
+            39.50652958846171
+          ],
+          [
+            33.5437133830566,
+            40.932605501492624
+          ],
+          [
+            31.73278691298222,
+            42.35868141452353
+          ],
+          [
+            29.921860442907843,
+            43.78475732755444
+          ],
+          [
+            28.110933972833493,
+            45.21083324058535
+          ],
+          [
+            26.300007502759115,
+            46.63690915361626
+          ],
+          [
+            24.489081032684737,
+            48.06298506664717
+          ],
+          [
+            22.67815456261036,
+            49.48906097967808
+          ],
+          [
+            20.86722809253598,
+            50.915136892708986
+          ],
+          [
+            19.056301622461604,
+            52.3412128057399
+          ],
+          [
+            17.245375152387254,
+            53.767288718770814
+          ],
+          [
+            15.434448682312876,
+            55.193364631801714
+          ],
+          [
+            13.623522212238498,
+            56.61944054483263
+          ],
+          [
+            11.81259574216412,
+            58.04551645786354
+          ],
+          [
+            10.001669272089742,
+            59.47159237089444
+          ],
+          [
+            8.190742802015393,
+            60.897668283925356
+          ],
+          [
+            6.379816331941015,
+            62.32374419695627
+          ],
+          [
+            4.568889861866637,
+            63.749820109987176
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 0,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            41.78192491967326,
+            0.873018568065098
+          ],
+          [
+            41.05163192845805,
+            2.4750934101396793
+          ],
+          [
+            40.321338937242814,
+            4.0771682522142605
+          ],
+          [
+            39.59104594602758,
+            5.679243094288841
+          ],
+          [
+            38.86075295481237,
+            7.281317936363423
+          ],
+          [
+            38.13045996359716,
+            8.883392778438003
+          ],
+          [
+            37.400166972381925,
+            10.485467620512583
+          ],
+          [
+            36.66987398116669,
+            12.087542462587164
+          ],
+          [
+            35.93958098995148,
+            13.689617304661747
+          ],
+          [
+            35.20928799873627,
+            15.291692146736327
+          ],
+          [
+            34.478995007521036,
+            16.89376698881091
+          ],
+          [
+            33.7487020163058,
+            18.495841830885492
+          ],
+          [
+            33.01840902509059,
+            20.09791667296007
+          ],
+          [
+            32.28811603387538,
+            21.699991515034654
+          ],
+          [
+            31.557823042660146,
+            23.302066357109233
+          ],
+          [
+            30.82753005144491,
+            24.904141199183815
+          ],
+          [
+            30.097237060229702,
+            26.506216041258398
+          ],
+          [
+            29.366944069014494,
+            28.108290883332977
+          ],
+          [
+            28.636651077799257,
+            29.71036572540756
+          ],
+          [
+            27.90635808658402,
+            31.312440567482138
+          ],
+          [
+            27.176065095368813,
+            32.91451540955672
+          ],
+          [
+            43.084486028457235,
+            34.5165902516313
+          ],
+          [
+            58.99290696154566,
+            36.118665093705886
+          ],
+          [
+            74.90132789463411,
+            37.720739935780465
+          ],
+          [
+            90.8097488277225,
+            39.322814777855044
+          ],
+          [
+            106.71816976081095,
+            40.92488961992963
+          ],
+          [
+            122.6265906938994,
+            42.52696446200421
+          ],
+          [
+            138.53501162698785,
+            44.12903930407879
+          ],
+          [
+            154.44343256007625,
+            45.731114146153374
+          ],
+          [
+            170.3518534931647,
+            47.33318898822795
+          ],
+          [
+            180.0,
+            48.304816081593394
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 1,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            48.304816081593394
+          ],
+          [
+            -173.7397255737469,
+            48.93526383030253
+          ],
+          [
+            -157.83130464065846,
+            50.53733867237712
+          ],
+          [
+            -141.92288370757,
+            52.1394135144517
+          ],
+          [
+            -126.01446277448156,
+            53.741488356526276
+          ],
+          [
+            -110.10604184139316,
+            55.34356319860086
+          ],
+          [
+            -94.19762090830471,
+            56.94563804067544
+          ],
+          [
+            -78.28919997521632,
+            58.54771288275003
+          ],
+          [
+            -62.38077904212787,
+            60.149787724824606
+          ],
+          [
+            -46.47235810903942,
+            61.75186256689919
+          ],
+          [
+            -30.563937175951025,
+            63.35393740897376
+          ],
+          [
+            -14.655516242862632,
+            64.95601225104835
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 1,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T15:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.82240791541028,
+            -4.151159961618262
+          ],
+          [
+            28.049285583943856,
+            -2.401952235320156
+          ],
+          [
+            27.276163252477403,
+            -0.6527445090220496
+          ],
+          [
+            26.50304092101095,
+            1.0964632172760567
+          ],
+          [
+            25.729918589544525,
+            2.845670943574163
+          ],
+          [
+            24.9567962580781,
+            4.594878669872269
+          ],
+          [
+            24.183673926611647,
+            6.3440863961703755
+          ],
+          [
+            23.410551595145193,
+            8.093294122468482
+          ],
+          [
+            22.63742926367877,
+            9.842501848766588
+          ],
+          [
+            21.864306932212344,
+            11.591709575064694
+          ],
+          [
+            21.09118460074589,
+            13.3409173013628
+          ],
+          [
+            20.318062269279437,
+            15.090125027660907
+          ],
+          [
+            19.544939937813012,
+            16.839332753959013
+          ],
+          [
+            18.771817606346588,
+            18.58854048025712
+          ],
+          [
+            17.998695274880134,
+            20.337748206555226
+          ],
+          [
+            17.22557294341368,
+            22.086955932853332
+          ],
+          [
+            16.452450611947256,
+            23.83616365915144
+          ],
+          [
+            15.679328280480831,
+            25.585371385449545
+          ],
+          [
+            14.906205949014378,
+            27.33457911174765
+          ],
+          [
+            14.133083617547925,
+            29.083786838045754
+          ],
+          [
+            13.3599612860815,
+            30.832994564343863
+          ],
+          [
+            29.029728942586473,
+            32.58220229064197
+          ],
+          [
+            44.69949659909142,
+            34.331410016940076
+          ],
+          [
+            60.36926425559636,
+            36.08061774323818
+          ],
+          [
+            76.03903191210134,
+            37.82982546953629
+          ],
+          [
+            91.70879956860631,
+            39.5790331958344
+          ],
+          [
+            107.37856722511128,
+            41.3282409221325
+          ],
+          [
+            123.0483348816162,
+            43.077448648430604
+          ],
+          [
+            138.71810253812117,
+            44.826656374728714
+          ],
+          [
+            154.38787019462615,
+            46.57586410102682
+          ],
+          [
+            170.05763785113106,
+            48.325071827324926
+          ],
+          [
+            180.0,
+            49.43493236065809
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 2,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            49.43493236065809
+          ],
+          [
+            -174.27259449236396,
+            50.07427955362303
+          ],
+          [
+            -158.602826835859,
+            51.82348727992114
+          ],
+          [
+            -142.93305917935402,
+            53.57269500621925
+          ],
+          [
+            -127.26329152284904,
+            55.32190273251735
+          ],
+          [
+            -111.59352386634413,
+            57.071110458815454
+          ],
+          [
+            -95.92375620983915,
+            58.820318185113564
+          ],
+          [
+            -80.25398855333418,
+            60.569525911411674
+          ],
+          [
+            -64.58422089682921,
+            62.31873363770978
+          ],
+          [
+            -48.91445324032429,
+            64.06794136400788
+          ],
+          [
+            -33.24468558381932,
+            65.81714909030599
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 2,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T16:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.634678181311301,
+            -8.544336790002633
+          ],
+          [
+            32.822036201235335,
+            -6.669353897233166
+          ],
+          [
+            50.00939422115934,
+            -4.794371004463699
+          ],
+          [
+            67.19675224108337,
+            -2.9193881116942313
+          ],
+          [
+            84.38411026100738,
+            -1.044405218924763
+          ],
+          [
+            101.57146828093141,
+            0.8305776738447044
+          ],
+          [
+            118.75882630085545,
+            2.705560566614171
+          ],
+          [
+            135.94618432077948,
+            4.580543459383639
+          ],
+          [
+            153.13354234070346,
+            6.455526352153107
+          ],
+          [
+            170.32090036062755,
+            8.330509244922576
+          ],
+          [
+            180.0,
+            9.386410112304096
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 3,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            9.386410112304096
+          ],
+          [
+            -172.49174161944848,
+            10.205492137692042
+          ],
+          [
+            -155.30438359952444,
+            12.080475030461512
+          ],
+          [
+            -138.1170255796004,
+            13.955457923230975
+          ],
+          [
+            -120.92966755967643,
+            15.830440816000445
+          ],
+          [
+            -103.7423095397524,
+            17.705423708769914
+          ],
+          [
+            -86.55495151982836,
+            19.58040660153938
+          ],
+          [
+            -69.36759349990433,
+            21.455389494308847
+          ],
+          [
+            -52.180235479980354,
+            23.330372387078313
+          ],
+          [
+            -34.99287746005626,
+            25.205355279847787
+          ],
+          [
+            -17.80551944013223,
+            27.080338172617253
+          ],
+          [
+            -0.6181614202082528,
+            28.95532106538672
+          ],
+          [
+            -3.154449505098569,
+            30.830303958156186
+          ],
+          [
+            -5.690737589988885,
+            32.70528685092565
+          ],
+          [
+            -8.227025674879314,
+            34.58026974369512
+          ],
+          [
+            -10.76331375976963,
+            36.45525263646459
+          ],
+          [
+            -13.299601844659946,
+            38.33023552923406
+          ],
+          [
+            -15.835889929550376,
+            40.205218422003526
+          ],
+          [
+            -18.372178014440692,
+            42.08020131477299
+          ],
+          [
+            -20.908466099331008,
+            43.95518420754246
+          ],
+          [
+            -23.444754184221324,
+            45.830167100311925
+          ],
+          [
+            -25.98104226911164,
+            47.70514999308139
+          ],
+          [
+            -28.51733035400207,
+            49.580132885850865
+          ],
+          [
+            -31.053618438892386,
+            51.455115778620325
+          ],
+          [
+            -33.5899065237827,
+            53.3300986713898
+          ],
+          [
+            -36.126194608673075,
+            55.205081564159265
+          ],
+          [
+            -38.66248269356345,
+            57.08006445692873
+          ],
+          [
+            -41.19877077845376,
+            58.955047349698205
+          ],
+          [
+            -43.73505886334408,
+            60.83003024246767
+          ],
+          [
+            -46.27134694823445,
+            62.70501313523714
+          ],
+          [
+            -48.807635033124825,
+            64.5799960280066
+          ],
+          [
+            -51.34392311801514,
+            66.45497892077607
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 3,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T17:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.2781949598602296,
+            -12.426596758442187
+          ],
+          [
+            19.427940940370434,
+            -10.442430803492343
+          ],
+          [
+            36.577686920880666,
+            -8.458264848542496
+          ],
+          [
+            53.72743290139087,
+            -6.474098893592652
+          ],
+          [
+            70.8771788819011,
+            -4.489932938642806
+          ],
+          [
+            88.0269248624113,
+            -2.5057669836929612
+          ],
+          [
+            105.17667084292151,
+            -0.5216010287431168
+          ],
+          [
+            122.32641682343171,
+            1.4625649262067277
+          ],
+          [
+            139.47616280394197,
+            3.4467308811565758
+          ],
+          [
+            156.62590878445212,
+            5.43089683610642
+          ],
+          [
+            173.77565476496238,
+            7.415062791056265
+          ],
+          [
+            180.0,
+            8.135197883509019
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 4,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -180.0,
+            8.135197883509019
+          ],
+          [
+            -169.0745992545274,
+            9.399228746006113
+          ],
+          [
+            -151.9248532740172,
+            11.383394700955954
+          ],
+          [
+            -134.775107293507,
+            13.367560655905802
+          ],
+          [
+            -117.6253613129968,
+            15.351726610855643
+          ],
+          [
+            -100.4756153324866,
+            17.33589256580549
+          ],
+          [
+            -83.32586935197634,
+            19.32005852075534
+          ],
+          [
+            -66.17612337146619,
+            21.304224475705183
+          ],
+          [
+            -49.02637739095593,
+            23.288390430655028
+          ],
+          [
+            -31.876631410445725,
+            25.272556385604872
+          ],
+          [
+            -14.726885429935464,
+            27.256722340554717
+          ],
+          [
+            -17.44309330975102,
+            29.24088829550456
+          ],
+          [
+            -20.159301189566463,
+            31.225054250454406
+          ],
+          [
+            -22.875509069381906,
+            33.20922020540425
+          ],
+          [
+            -25.591716949197348,
+            35.193386160354095
+          ],
+          [
+            -28.307924829012848,
+            37.17755211530394
+          ],
+          [
+            -31.02413270882829,
+            39.161718070253784
+          ],
+          [
+            -33.74034058864373,
+            41.14588402520363
+          ],
+          [
+            -36.45654846845923,
+            43.13004998015348
+          ],
+          [
+            -39.172756348274675,
+            45.114215935103324
+          ],
+          [
+            -41.88896422809012,
+            47.09838189005317
+          ],
+          [
+            -44.60517210790562,
+            49.08254784500302
+          ],
+          [
+            -47.32137998772106,
+            51.06671379995286
+          ],
+          [
+            -50.03758786753656,
+            53.05087975490271
+          ],
+          [
+            -52.753795747352,
+            55.03504570985255
+          ],
+          [
+            -55.47000362716744,
+            57.0192116648024
+          ],
+          [
+            -58.18621150698294,
+            59.00337761975224
+          ],
+          [
+            -60.902419386798385,
+            60.98754357470209
+          ],
+          [
+            -63.61862726661383,
+            62.97170952965193
+          ],
+          [
+            -66.33483514642933,
+            64.95587548460178
+          ],
+          [
+            -69.05104302624477,
+            66.94004143955162
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 4,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T18:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.208984451935976,
+            -15.885022409750773
+          ],
+          [
+            -12.095662712087574,
+            -13.804985980755005
+          ],
+          [
+            -12.982340972239172,
+            -11.724949551759238
+          ],
+          [
+            -13.86901923239077,
+            -9.64491312276347
+          ],
+          [
+            -14.755697492542367,
+            -7.564876693767701
+          ],
+          [
+            -15.642375752693965,
+            -5.4848402647719325
+          ],
+          [
+            -16.529054012845563,
+            -3.404803835776164
+          ],
+          [
+            -17.41573227299716,
+            -1.3247674067803974
+          ],
+          [
+            -18.30241053314876,
+            0.7552690222153711
+          ],
+          [
+            -19.189088793300357,
+            2.8353054512111395
+          ],
+          [
+            -20.075767053451955,
+            4.915341880206908
+          ],
+          [
+            -20.962445313603666,
+            6.9953783092026764
+          ],
+          [
+            -21.84912357375515,
+            9.075414738198445
+          ],
+          [
+            -22.735801833906862,
+            11.155451167194213
+          ],
+          [
+            -23.622480094058346,
+            13.235487596189978
+          ],
+          [
+            -24.509158354210058,
+            15.315524025185747
+          ],
+          [
+            -25.395836614361542,
+            17.395560454181513
+          ],
+          [
+            -26.282514874513254,
+            19.475596883177282
+          ],
+          [
+            -27.169193134664738,
+            21.55563331217305
+          ],
+          [
+            -28.055871394816393,
+            23.63566974116882
+          ],
+          [
+            -28.94254965496799,
+            25.715706170164587
+          ],
+          [
+            -31.817265363646356,
+            27.795742599160356
+          ],
+          [
+            -34.69198107232472,
+            29.875779028156124
+          ],
+          [
+            -37.56669678100309,
+            31.955815457151893
+          ],
+          [
+            -40.441412489681454,
+            34.03585188614766
+          ],
+          [
+            -43.31612819835982,
+            36.11588831514343
+          ],
+          [
+            -46.190843907038186,
+            38.1959247441392
+          ],
+          [
+            -49.06555961571655,
+            40.27596117313496
+          ],
+          [
+            -51.94027532439492,
+            42.35599760213073
+          ],
+          [
+            -54.814991033073284,
+            44.436034031126496
+          ],
+          [
+            -57.689706741751706,
+            46.516070460122265
+          ],
+          [
+            -60.56442245043007,
+            48.59610688911803
+          ],
+          [
+            -63.43913815910844,
+            50.6761433181138
+          ],
+          [
+            -66.3138538677868,
+            52.75617974710957
+          ],
+          [
+            -69.18856957646517,
+            54.83621617610534
+          ],
+          [
+            -72.06328528514354,
+            56.91625260510111
+          ],
+          [
+            -74.9380009938219,
+            58.996289034096876
+          ],
+          [
+            -77.81271670250027,
+            61.076325463092644
+          ],
+          [
+            -80.68743241117863,
+            63.15636189208841
+          ],
+          [
+            -83.562148119857,
+            65.23639832108418
+          ],
+          [
+            -86.43686382853537,
+            67.31643475007995
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 5,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T19:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -24.80102443689043,
+            -18.985891638718577
+          ],
+          [
+            -25.723321517692284,
+            -16.82091359209011
+          ],
+          [
+            -26.645618598494252,
+            -14.655935545461643
+          ],
+          [
+            -27.56791567929622,
+            -12.490957498833177
+          ],
+          [
+            -28.490212760098075,
+            -10.32597945220471
+          ],
+          [
+            -29.412509840900043,
+            -8.161001405576243
+          ],
+          [
+            -30.334806921701954,
+            -5.996023358947777
+          ],
+          [
+            -31.257104002503866,
+            -3.8310453123193113
+          ],
+          [
+            -32.17940108330578,
+            -1.6660672656908417
+          ],
+          [
+            -33.10169816410769,
+            0.4989107809376243
+          ],
+          [
+            -34.0239952449096,
+            2.6638888275660904
+          ],
+          [
+            -34.94629232571151,
+            4.82886687419456
+          ],
+          [
+            -35.86858940651342,
+            6.9938449208230224
+          ],
+          [
+            -36.79088648731533,
+            9.158822967451492
+          ],
+          [
+            -37.713183568117245,
+            11.323801014079955
+          ],
+          [
+            -38.635480648919156,
+            13.488779060708424
+          ],
+          [
+            -39.557777729721124,
+            15.653757107336894
+          ],
+          [
+            -40.480074810523035,
+            17.818735153965356
+          ],
+          [
+            -41.40237189132495,
+            19.983713200593826
+          ],
+          [
+            -42.32466897212686,
+            22.14869124722229
+          ],
+          [
+            -43.24696605292877,
+            24.313669293850758
+          ],
+          [
+            -46.262369138110955,
+            26.478647340479228
+          ],
+          [
+            -49.2777722232932,
+            28.643625387107697
+          ],
+          [
+            -52.293175308475384,
+            30.80860343373616
+          ],
+          [
+            -55.308578393657626,
+            32.97358148036463
+          ],
+          [
+            -58.32398147883981,
+            35.13855952699309
+          ],
+          [
+            -61.339384564022,
+            37.30353757362156
+          ],
+          [
+            -64.35478764920424,
+            39.46851562025003
+          ],
+          [
+            -67.37019073438643,
+            41.63349366687849
+          ],
+          [
+            -70.38559381956867,
+            43.79847171350696
+          ],
+          [
+            -73.40099690475085,
+            45.96344976013543
+          ],
+          [
+            -76.4163999899331,
+            48.128427806763895
+          ],
+          [
+            -79.43180307511528,
+            50.29340585339236
+          ],
+          [
+            -82.44720616029747,
+            52.458383900020834
+          ],
+          [
+            -85.46260924547971,
+            54.6233619466493
+          ],
+          [
+            -88.4780123306619,
+            56.78833999327776
+          ],
+          [
+            -91.49341541584408,
+            58.953318039906236
+          ],
+          [
+            -94.50881850102633,
+            61.1182960865347
+          ],
+          [
+            -97.52422158620851,
+            63.28327413316316
+          ],
+          [
+            -100.5396246713907,
+            65.44825217979162
+          ],
+          [
+            -103.55502775657294,
+            67.6132302264201
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 6,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T20:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -38.47959081634542,
+            -21.781327207735295
+          ],
+          [
+            -39.43690656348849,
+            -19.540534903864007
+          ],
+          [
+            -40.39422231063156,
+            -17.29974259999272
+          ],
+          [
+            -41.351538057774576,
+            -15.058950296121434
+          ],
+          [
+            -42.308853804917646,
+            -12.818157992250145
+          ],
+          [
+            -43.26616955206072,
+            -10.577365688378858
+          ],
+          [
+            -44.22348529920379,
+            -8.336573384507572
+          ],
+          [
+            -45.18080104634686,
+            -6.095781080636284
+          ],
+          [
+            -46.13811679348987,
+            -3.854988776764994
+          ],
+          [
+            -47.09543254063294,
+            -1.6141964728937097
+          ],
+          [
+            -48.05274828777601,
+            0.6265958309775783
+          ],
+          [
+            -49.01006403491908,
+            2.8673881348488663
+          ],
+          [
+            -49.96737978206215,
+            5.108180438720151
+          ],
+          [
+            -50.92469552920517,
+            7.348972742591442
+          ],
+          [
+            -51.88201127634824,
+            9.589765046462727
+          ],
+          [
+            -52.83932702349131,
+            11.830557350334011
+          ],
+          [
+            -53.79664277063438,
+            14.071349654205306
+          ],
+          [
+            -54.75395851777745,
+            16.312141958076587
+          ],
+          [
+            -55.71127426492046,
+            18.552934261947875
+          ],
+          [
+            -56.66859001206353,
+            20.793726565819163
+          ],
+          [
+            -57.6259057592066,
+            23.03451886969045
+          ],
+          [
+            -60.76698060647516,
+            25.275311173561736
+          ],
+          [
+            -63.908055453743714,
+            27.516103477433024
+          ],
+          [
+            -67.04913030101233,
+            29.75689578130431
+          ],
+          [
+            -70.19020514828088,
+            31.997688085175596
+          ],
+          [
+            -73.33127999554944,
+            34.238480389046885
+          ],
+          [
+            -76.47235484281799,
+            36.47927269291817
+          ],
+          [
+            -79.6134296900866,
+            38.72006499678946
+          ],
+          [
+            -82.75450453735516,
+            40.96085730066075
+          ],
+          [
+            -85.89557938462372,
+            43.20164960453204
+          ],
+          [
+            -89.03665423189227,
+            45.442441908403325
+          ],
+          [
+            -92.17772907916083,
+            47.68323421227461
+          ],
+          [
+            -95.31880392642944,
+            49.924026516145894
+          ],
+          [
+            -98.459878773698,
+            52.16481882001719
+          ],
+          [
+            -101.60095362096655,
+            54.40561112388847
+          ],
+          [
+            -104.74202846823516,
+            56.64640342775975
+          ],
+          [
+            -107.88310331550372,
+            58.88719573163105
+          ],
+          [
+            -111.02417816277227,
+            61.12798803550233
+          ],
+          [
+            -114.16525301004083,
+            63.368780339373615
+          ],
+          [
+            -117.30632785730938,
+            65.6095726432449
+          ],
+          [
+            -120.44740270457794,
+            67.85036494711619
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 7,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T21:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -52.23120924451388,
+            -24.31328735350509
+          ],
+          [
+            -53.22305200907249,
+            -22.004406702087906
+          ],
+          [
+            -54.2148947736311,
+            -19.695526050670725
+          ],
+          [
+            -55.206737538189714,
+            -17.386645399253545
+          ],
+          [
+            -56.198580302748326,
+            -15.077764747836362
+          ],
+          [
+            -57.19042306730694,
+            -12.76888409641918
+          ],
+          [
+            -58.18226583186549,
+            -10.460003445001998
+          ],
+          [
+            -59.174108596424105,
+            -8.151122793584818
+          ],
+          [
+            -60.16595136098272,
+            -5.842242142167635
+          ],
+          [
+            -61.15779412554133,
+            -3.533361490750451
+          ],
+          [
+            -62.14963689009994,
+            -1.2244808393332711
+          ],
+          [
+            -63.14147965465855,
+            1.0843998120839125
+          ],
+          [
+            -64.13332241921717,
+            3.3932804635010925
+          ],
+          [
+            -65.12516518377578,
+            5.702161114918276
+          ],
+          [
+            -66.11700794833439,
+            8.011041766335453
+          ],
+          [
+            -67.10885071289295,
+            10.319922417752636
+          ],
+          [
+            -68.10069347745156,
+            12.62880306916982
+          ],
+          [
+            -69.09253624201017,
+            14.937683720587003
+          ],
+          [
+            -70.08437900656878,
+            17.246564372004187
+          ],
+          [
+            -71.0762217711274,
+            19.555445023421363
+          ],
+          [
+            -72.068064535686,
+            21.864325674838547
+          ],
+          [
+            -75.32202954816086,
+            24.17320632625573
+          ],
+          [
+            -78.5759945606357,
+            26.48208697767291
+          ],
+          [
+            -81.82995957311056,
+            28.79096762909009
+          ],
+          [
+            -85.08392458558535,
+            31.099848280507274
+          ],
+          [
+            -88.3378895980602,
+            33.40872893192446
+          ],
+          [
+            -91.59185461053505,
+            35.71760958334164
+          ],
+          [
+            -94.8458196230099,
+            38.02649023475882
+          ],
+          [
+            -98.09978463548475,
+            40.335370886176
+          ],
+          [
+            -101.3537496479596,
+            42.644251537593185
+          ],
+          [
+            -104.60771466043445,
+            44.95313218901036
+          ],
+          [
+            -107.8616796729093,
+            47.262012840427545
+          ],
+          [
+            -111.11564468538415,
+            49.57089349184473
+          ],
+          [
+            -114.369609697859,
+            51.87977414326191
+          ],
+          [
+            -117.6235747103338,
+            54.18865479467909
+          ],
+          [
+            -120.87753972280865,
+            56.49753544609627
+          ],
+          [
+            -124.1315047352835,
+            58.806416097513456
+          ],
+          [
+            -127.38546974775835,
+            61.11529674893064
+          ],
+          [
+            -130.6394347602332,
+            63.42417740034782
+          ],
+          [
+            -133.893399772708,
+            65.733058051765
+          ],
+          [
+            -137.14736478518284,
+            68.04193870318218
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 8,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T22:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -66.04568987613408,
+            -26.616140742857198
+          ],
+          [
+            -67.07162232759606,
+            -24.245782889035745
+          ],
+          [
+            -68.09755477905804,
+            -21.875425035214295
+          ],
+          [
+            -69.12348723052003,
+            -19.505067181392842
+          ],
+          [
+            -70.14941968198201,
+            -17.134709327571393
+          ],
+          [
+            -71.175352133444,
+            -14.76435147374994
+          ],
+          [
+            -72.20128458490603,
+            -12.393993619928489
+          ],
+          [
+            -73.22721703636802,
+            -10.023635766107038
+          ],
+          [
+            -74.25314948783,
+            -7.653277912285585
+          ],
+          [
+            -75.27908193929198,
+            -5.282920058464132
+          ],
+          [
+            -76.30501439075397,
+            -2.9125622046426827
+          ],
+          [
+            -77.33094684221595,
+            -0.5422043508212298
+          ],
+          [
+            -78.35687929367793,
+            1.8281535030002196
+          ],
+          [
+            -79.38281174513992,
+            4.1985113568216725
+          ],
+          [
+            -80.4087441966019,
+            6.568869210643122
+          ],
+          [
+            -81.43467664806394,
+            8.939227064464575
+          ],
+          [
+            -82.46060909952593,
+            11.309584918286028
+          ],
+          [
+            -83.48654155098791,
+            13.679942772107474
+          ],
+          [
+            -84.51247400244989,
+            16.050300625928934
+          ],
+          [
+            -85.53840645391188,
+            18.42065847975038
+          ],
+          [
+            -86.56433890537386,
+            20.791016333571832
+          ],
+          [
+            -89.92021917309955,
+            23.161374187393285
+          ],
+          [
+            -93.27609944082525,
+            25.531732041214735
+          ],
+          [
+            -96.63197970855094,
+            27.902089895036188
+          ],
+          [
+            -99.98785997627664,
+            30.272447748857637
+          ],
+          [
+            -103.34374024400233,
+            32.64280560267909
+          ],
+          [
+            -106.69962051172797,
+            35.01316345650054
+          ],
+          [
+            -110.05550077945372,
+            37.383521310321996
+          ],
+          [
+            -113.41138104717936,
+            39.75387916414344
+          ],
+          [
+            -116.76726131490511,
+            42.1242370179649
+          ],
+          [
+            -120.12314158263075,
+            44.49459487178635
+          ],
+          [
+            -123.47902185035645,
+            46.8649527256078
+          ],
+          [
+            -126.83490211808214,
+            49.23531057942925
+          ],
+          [
+            -130.19078238580784,
+            51.6056684332507
+          ],
+          [
+            -133.54666265353353,
+            53.97602628707215
+          ],
+          [
+            -136.90254292125923,
+            56.346384140893605
+          ],
+          [
+            -140.25842318898492,
+            58.71674199471506
+          ],
+          [
+            -143.61430345671062,
+            61.0870998485365
+          ],
+          [
+            -146.9701837244363,
+            63.457457702357964
+          ],
+          [
+            -150.32606399216195,
+            65.82781555617942
+          ],
+          [
+            -153.6819442598877,
+            68.19817341000086
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 9,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-10T23:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -79.91514096984207,
+            -28.71842246346426
+          ],
+          [
+            -80.97474942895093,
+            -26.29229606624627
+          ],
+          [
+            -82.03435788805979,
+            -23.866169669028277
+          ],
+          [
+            -83.09396634716865,
+            -21.440043271810286
+          ],
+          [
+            -84.1535748062775,
+            -19.013916874592294
+          ],
+          [
+            -85.21318326538642,
+            -16.587790477374302
+          ],
+          [
+            -86.27279172449528,
+            -14.16166408015631
+          ],
+          [
+            -87.33240018360414,
+            -11.735537682938318
+          ],
+          [
+            -88.392008642713,
+            -9.309411285720326
+          ],
+          [
+            -89.45161710182185,
+            -6.8832848885023346
+          ],
+          [
+            -90.51122556093071,
+            -4.457158491284343
+          ],
+          [
+            -91.57083402003957,
+            -2.0310320940663473
+          ],
+          [
+            -92.63044247914843,
+            0.39509430315164096
+          ],
+          [
+            -93.69005093825729,
+            2.821220700369633
+          ],
+          [
+            -94.74965939736614,
+            5.247347097587625
+          ],
+          [
+            -95.809267856475,
+            7.6734734948056165
+          ],
+          [
+            -96.86887631558392,
+            10.099599892023608
+          ],
+          [
+            -97.92848477469278,
+            12.5257262892416
+          ],
+          [
+            -98.98809323380164,
+            14.951852686459592
+          ],
+          [
+            -100.0477016929105,
+            17.377979083677584
+          ],
+          [
+            -101.10731015201935,
+            19.804105480895576
+          ],
+          [
+            -104.55560995786357,
+            22.23023187811357
+          ],
+          [
+            -108.00390976370772,
+            24.656358275331563
+          ],
+          [
+            -111.45220956955188,
+            27.082484672549555
+          ],
+          [
+            -114.90050937539604,
+            29.508611069767547
+          ],
+          [
+            -118.34880918124026,
+            31.93473746698554
+          ],
+          [
+            -121.79710898708441,
+            34.36086386420353
+          ],
+          [
+            -125.24540879292863,
+            36.78699026142152
+          ],
+          [
+            -128.6937085987728,
+            39.21311665863952
+          ],
+          [
+            -132.14200840461694,
+            41.639243055857506
+          ],
+          [
+            -135.59030821046116,
+            44.065369453075505
+          ],
+          [
+            -139.03860801630532,
+            46.4914958502935
+          ],
+          [
+            -142.48690782214953,
+            48.91762224751149
+          ],
+          [
+            -145.9352076279937,
+            51.34374864472948
+          ],
+          [
+            -149.38350743383785,
+            53.769875041947465
+          ],
+          [
+            -152.831807239682,
+            56.196001439165464
+          ],
+          [
+            -156.28010704552622,
+            58.622127836383456
+          ],
+          [
+            -159.72840685137044,
+            61.04825423360145
+          ],
+          [
+            -163.1767066572146,
+            63.47438063081944
+          ],
+          [
+            -166.62500646305875,
+            65.90050702803742
+          ],
+          [
+            -170.0733062689029,
+            68.32663342525542
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 10,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-11T00:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -93.8333236190382,
+            -30.64408356976201
+          ],
+          [
+            -94.92620079789327,
+            -28.16715611524289
+          ],
+          [
+            -96.01907797674829,
+            -25.690228660723765
+          ],
+          [
+            -97.11195515560337,
+            -23.213301206204644
+          ],
+          [
+            -98.20483233445839,
+            -20.73637375168552
+          ],
+          [
+            -99.29770951331346,
+            -18.2594462971664
+          ],
+          [
+            -100.39058669216848,
+            -15.782518842647278
+          ],
+          [
+            -101.48346387102356,
+            -13.305591388128157
+          ],
+          [
+            -102.57634104987858,
+            -10.828663933609029
+          ],
+          [
+            -103.66921822873365,
+            -8.351736479089908
+          ],
+          [
+            -104.76209540758873,
+            -5.874809024570787
+          ],
+          [
+            -105.85497258644375,
+            -3.3978815700516627
+          ],
+          [
+            -106.94784976529877,
+            -0.9209541155325454
+          ],
+          [
+            -108.04072694415385,
+            1.5559733389865826
+          ],
+          [
+            -109.13360412300892,
+            4.032900793505696
+          ],
+          [
+            -110.22648130186394,
+            6.509828248024824
+          ],
+          [
+            -111.31935848071902,
+            8.986755702543952
+          ],
+          [
+            -112.4122356595741,
+            11.463683157063066
+          ],
+          [
+            -113.50511283842911,
+            13.940610611582194
+          ],
+          [
+            -114.59799001728413,
+            16.417538066101308
+          ],
+          [
+            -115.69086719613921,
+            18.894465520620436
+          ],
+          [
+            -119.22331437373828,
+            21.371392975139557
+          ],
+          [
+            -122.75576155133734,
+            23.848320429658678
+          ],
+          [
+            -126.28820872893641,
+            26.3252478841778
+          ],
+          [
+            -129.82065590653548,
+            28.802175338696923
+          ],
+          [
+            -133.35310308413455,
+            31.279102793216044
+          ],
+          [
+            -136.88555026173356,
+            33.75603024773517
+          ],
+          [
+            -140.41799743933268,
+            36.23295770225428
+          ],
+          [
+            -143.9504446169317,
+            38.70988515677341
+          ],
+          [
+            -147.48289179453081,
+            41.18681261129254
+          ],
+          [
+            -151.01533897212983,
+            43.66374006581165
+          ],
+          [
+            -154.54778614972895,
+            46.14066752033078
+          ],
+          [
+            -158.08023332732796,
+            48.617594974849894
+          ],
+          [
+            -161.61268050492708,
+            51.09452242936902
+          ],
+          [
+            -165.1451276825261,
+            53.571449883888135
+          ],
+          [
+            -168.67757486012516,
+            56.04837733840726
+          ],
+          [
+            -172.21002203772423,
+            58.52530479292639
+          ],
+          [
+            -175.7424692153233,
+            61.002232247445505
+          ],
+          [
+            -179.27491639292236,
+            63.47915970196463
+          ],
+          [
+            -180.0,
+            63.987583296967415
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 11,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            180.0,
+            63.987583296967415
+          ],
+          [
+            177.19263642947857,
+            65.95608715648375
+          ],
+          [
+            173.6601892518795,
+            68.43301461100287
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 11,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-11T01:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -107.79521586496116,
+            -32.41341011377244
+          ],
+          [
+            -108.9209514243966,
+            -29.890033098372403
+          ],
+          [
+            -110.04668698383205,
+            -27.366656082972362
+          ],
+          [
+            -111.17242254326754,
+            -24.843279067572322
+          ],
+          [
+            -112.29815810270293,
+            -22.31990205217228
+          ],
+          [
+            -113.42389366213843,
+            -19.796525036772238
+          ],
+          [
+            -114.54962922157387,
+            -17.2731480213722
+          ],
+          [
+            -115.6753647810093,
+            -14.74977100597216
+          ],
+          [
+            -116.80110034044475,
+            -12.226393990572117
+          ],
+          [
+            -117.92683589988019,
+            -9.703016975172076
+          ],
+          [
+            -119.05257145931569,
+            -7.179639959772036
+          ],
+          [
+            -120.17830701875107,
+            -4.656262944371992
+          ],
+          [
+            -121.30404257818657,
+            -2.1328859289719553
+          ],
+          [
+            -122.42977813762201,
+            0.39049108642808505
+          ],
+          [
+            -123.55551369705745,
+            2.913868101828122
+          ],
+          [
+            -124.68124925649289,
+            5.437245117228166
+          ],
+          [
+            -125.80698481592833,
+            7.96062213262821
+          ],
+          [
+            -126.93272037536383,
+            10.483999148028246
+          ],
+          [
+            -128.0584559347992,
+            13.00737616342829
+          ],
+          [
+            -129.1841914942347,
+            15.530753178828327
+          ],
+          [
+            -130.30992705367015,
+            18.05413019422837
+          ],
+          [
+            -133.91927039788038,
+            20.57750720962841
+          ],
+          [
+            -137.52861374209067,
+            23.10088422502845
+          ],
+          [
+            -141.13795708630096,
+            25.624261240428492
+          ],
+          [
+            -144.7473004305112,
+            28.147638255828532
+          ],
+          [
+            -148.35664377472142,
+            30.671015271228576
+          ],
+          [
+            -151.9659871189317,
+            33.19439228662861
+          ],
+          [
+            -155.575330463142,
+            35.71776930202866
+          ],
+          [
+            -159.18467380735223,
+            38.2411463174287
+          ],
+          [
+            -162.79401715156246,
+            40.76452333282874
+          ],
+          [
+            -166.40336049577274,
+            43.287900348228774
+          ],
+          [
+            -170.01270383998298,
+            45.81127736362882
+          ],
+          [
+            -173.6220471841932,
+            48.33465437902886
+          ],
+          [
+            -177.2313905284035,
+            50.8580313944289
+          ],
+          [
+            -180.0,
+            52.7936315407691
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 12,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 0,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            180.0,
+            52.7936315407691
+          ],
+          [
+            179.15926612738622,
+            53.381408409828936
+          ],
+          [
+            175.549922783176,
+            55.90478542522898
+          ],
+          [
+            171.94057943896576,
+            58.42816244062902
+          ],
+          [
+            168.33123609475547,
+            60.95153945602906
+          ],
+          [
+            164.72189275054518,
+            63.474916471429104
+          ],
+          [
+            161.11254940633495,
+            65.99829348682914
+          ],
+          [
+            157.50320606212472,
+            68.52167050222918
+          ]
+        ]
+      },
+      "properties": {
+        "geometry_role": "separator_vertical_scan_candidate",
+        "section_index": 12,
+        "samples": 41,
+        "scan_role": "lower_best_upper_candidate",
+        "note": "diagnostic_only_not_visibility_function",
+        "time_utc": "2016-01-11T02:21:28.310662Z",
+        "source": "dense_legacy_sections",
+        "longitude_convention": "legacy-as-east",
+        "experimental": true,
+        "segment_index": 1,
+        "segment_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "geometry_role": "first_visibility_marker",
+        "source": "dense_legacy_sections",
+        "section_index": 0,
+        "time_utc": "2016-01-10T14:21:28.310662Z"
+      }
+    }
+  ],
+  "properties": {
+    "mode": "separator-diagnostic",
+    "section_count": 13,
+    "diagnostic_section_count": 13,
+    "interval_minutes": 60,
+    "duration_hours": 12,
+    "longitude_convention": "legacy-as-east",
+    "include_vertical_scan": true,
+    "vertical_scan_samples": 41,
+    "point_feature_count": 39,
+    "trajectory_feature_count": 4,
+    "triplet_feature_count": 15,
+    "vertical_scan_feature_count": 19,
+    "first_visibility_marker_feature_count": 1,
+    "total_feature_count": 78,
+    "experimental": true,
+    "canonical": false,
+    "upper_lower_span_min": 57.043036521236395,
+    "upper_lower_span_max": 100.93508061600163,
+    "first_section_upper_lower_span": 57.043036521236395
+  }
+}

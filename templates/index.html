@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hilal Görünürlük Haritası</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=3">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel">
+        <div class="intro">
+          <h1>Hilal Görünürlük Haritası</h1>
+          <p>Tarih ve saat girdisine göre hilal görünürlük sınırları harita üzerinde gösterilir.</p>
+        </div>
+
+        <form id="visibility-form" class="controls">
+          <fieldset class="datetime-group">
+            <legend>Kavuşum Tarihi ve Saati (UTC)</legend>
+            <p>Tüm değerler UTC olarak değerlendirilir.</p>
+            <div class="datetime-grid">
+              <label>
+                <span>Gün</span>
+                <input id="day" name="day" type="number" min="1" max="31" placeholder="GG" autocomplete="off">
+              </label>
+              <label>
+                <span>Ay</span>
+                <input id="month" name="month" type="number" min="1" max="12" placeholder="AA" autocomplete="off">
+              </label>
+              <label>
+                <span>Yıl</span>
+                <input id="year" name="year" type="number" min="1" placeholder="YYYY" autocomplete="off">
+              </label>
+              <label>
+                <span>Saat</span>
+                <input id="hour" name="hour" type="number" min="0" max="23" placeholder="SS" autocomplete="off">
+              </label>
+              <label>
+                <span>Dakika</span>
+                <input id="minute" name="minute" type="number" min="0" max="59" placeholder="DD" autocomplete="off">
+              </label>
+            </div>
+          </fieldset>
+
+          <label>
+            <span>Harita modu</span>
+            <select id="mode" name="mode">
+              <option value="standard" selected>Standard Boundary</option>
+              <option value="raw">Raw Visibility Limits</option>
+            </select>
+          </label>
+
+          <label class="checkbox-row">
+            <input id="fill" name="fill" type="checkbox" checked>
+            <span>Görünürlük bölgesini boya</span>
+          </label>
+
+          <button id="submit-button" type="submit">Haritayı Oluştur</button>
+        </form>
+
+        <div class="status-row">
+          <span id="loading" hidden>Hesaplanıyor...</span>
+          <span id="error-message" class="error-message" role="alert"></span>
+        </div>
+      </section>
+
+      <section class="map-wrap">
+        <div id="map"></div>
+        <div class="legend">
+          <div><span class="legend-swatch fill"></span>Boyalı alan: görünürlük bölgesi temsili</div>
+          <div><span class="legend-swatch line"></span>Kırmızı çizgi: görünürlük sınırı</div>
+          <div><span class="legend-swatch marker"></span>Marker: ilk görünürlük noktası</div>
+          <div><span class="legend-swatch sun"></span>Sun: Güneş konumu</div>
+          <div><span class="legend-swatch moon"></span>Moon: Ay konumu</div>
+        </div>
+      </section>
+    </main>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+    <script src="{{ url_for('static', filename='js/main.js') }}?v=3"></script>
+  </body>
+</html>

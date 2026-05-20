@@ -1,0 +1,88 @@
+{
+  "prefix": "jan_test",
+  "conjunction": "2016-01-10T01:31:00Z",
+  "mode": "tangent-head-closure-local-frame",
+  "presets": [
+    {
+      "name": "conservative",
+      "output": "C:\\Users\\YUSUF CAN\\Desktop\\SIFIRDAN\\tmp_pytest\\investigation_20260520052229\\test_tangent_head_local_frame_0\\jan_test_tangent_head_local_frame_conservative.geojson",
+      "features": 3,
+      "max_geojson_jump": 19.22440610472927,
+      "first_marker": [
+        40.78741926335408,
+        35.22830184936898
+      ],
+      "raw_jumps": {
+        "upper_lat2": 19.22440610472927,
+        "center_lat0": 13.978122706289753,
+        "lower_lat1": 13.18772973409898
+      },
+      "local_jumps": {
+        "upper_lat2": 19.22440610472927,
+        "center_lat0": 13.978122706289753,
+        "lower_lat1": 13.18772973409898
+      },
+      "params": {
+        "tangent_scale": 0.3,
+        "nose_forward_scale": 0.25,
+        "center_pull": 0.2,
+        "max_radius_factor": 1.8,
+        "samples": 64
+      }
+    },
+    {
+      "name": "default",
+      "output": "C:\\Users\\YUSUF CAN\\Desktop\\SIFIRDAN\\tmp_pytest\\investigation_20260520052229\\test_tangent_head_local_frame_0\\jan_test_tangent_head_local_frame_default.geojson",
+      "features": 3,
+      "max_geojson_jump": 19.22440610472927,
+      "first_marker": [
+        40.78741926335408,
+        35.22830184936898
+      ],
+      "raw_jumps": {
+        "upper_lat2": 19.22440610472927,
+        "center_lat0": 13.978122706289753,
+        "lower_lat1": 13.18772973409898
+      },
+      "local_jumps": {
+        "upper_lat2": 19.22440610472927,
+        "center_lat0": 13.978122706289753,
+        "lower_lat1": 13.18772973409898
+      },
+      "params": {
+        "tangent_scale": 0.42,
+        "nose_forward_scale": 0.35,
+        "center_pull": 0.15,
+        "max_radius_factor": 1.8,
+        "samples": 64
+      }
+    },
+    {
+      "name": "stronger_nose",
+      "output": "C:\\Users\\YUSUF CAN\\Desktop\\SIFIRDAN\\tmp_pytest\\investigation_20260520052229\\test_tangent_head_local_frame_0\\jan_test_tangent_head_local_frame_stronger_nose.geojson",
+      "features": 3,
+      "max_geojson_jump": 19.22440610472927,
+      "first_marker": [
+        40.78741926335408,
+        35.22830184936898
+      ],
+      "raw_jumps": {
+        "upper_lat2": 19.22440610472927,
+        "center_lat0": 13.978122706289753,
+        "lower_lat1": 13.18772973409898
+      },
+      "local_jumps": {
+        "upper_lat2": 19.22440610472927,
+        "center_lat0": 13.978122706289753,
+        "lower_lat1": 13.18772973409898
+      },
+      "params": {
+        "tangent_scale": 0.55,
+        "nose_forward_scale": 0.45,
+        "center_pull": 0.1,
+        "max_radius_factor": 1.8,
+        "samples": 64
+      }
+    }
+  ]
+}

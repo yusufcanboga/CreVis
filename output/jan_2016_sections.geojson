@@ -1,0 +1,500 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.568889861866637,
+          63.749820109987176
+        ]
+      },
+      "properties": {
+        "section_index": 0,
+        "section_label": "first_visibility",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "distant_deg": 8.000045033176244,
+        "moon_altitude_deg": 6.284582748208211,
+        "point_role": "lat2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.78741926335408,
+          35.22830184936898
+        ]
+      },
+      "properties": {
+        "section_index": 0,
+        "section_label": "first_visibility",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "distant_deg": 8.000045033176244,
+        "moon_altitude_deg": 6.284582748208211,
+        "point_role": "lat0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.412315397391126,
+          6.706783588750782
+        ]
+      },
+      "properties": {
+        "section_index": 0,
+        "section_label": "first_visibility",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "distant_deg": 8.000045033176244,
+        "moon_altitude_deg": 6.284582748208211,
+        "point_role": "lat1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.75446224169957,
+          66.78083241367366
+        ]
+      },
+      "properties": {
+        "section_index": 1,
+        "section_label": "section_1",
+        "time_utc": "2016-01-10T18:00:00Z",
+        "distant_deg": 9.646386609218778,
+        "moon_altitude_deg": 7.910488268129596,
+        "point_role": "lat2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.664497858713048,
+          27.845431675038498
+        ]
+      },
+      "properties": {
+        "section_index": 1,
+        "section_label": "section_1",
+        "time_utc": "2016-01-10T18:00:00Z",
+        "distant_deg": 9.646386609218778,
+        "moon_altitude_deg": 7.910488268129596,
+        "point_role": "lat0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0746704864816365,
+          -11.089969063596673
+        ]
+      },
+      "properties": {
+        "section_index": 1,
+        "section_label": "section_1",
+        "time_utc": "2016-01-10T18:00:00Z",
+        "distant_deg": 9.646386609218778,
+        "moon_altitude_deg": 7.910488268129596,
+        "point_role": "lat1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -164.22265609071053,
+          68.28346218411006
+        ]
+      },
+      "properties": {
+        "section_index": 2,
+        "section_label": "section_2",
+        "time_utc": "2016-01-11T00:00:00Z",
+        "distant_deg": 12.546352868972924,
+        "moon_altitude_deg": 10.791715920477996,
+        "point_role": "lat2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.89794660212425,
+          20.147959039821586
+        ]
+      },
+      "properties": {
+        "section_index": 2,
+        "section_label": "section_2",
+        "time_utc": "2016-01-11T00:00:00Z",
+        "distant_deg": 12.546352868972924,
+        "moon_altitude_deg": 10.791715920477996,
+        "point_role": "lat0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.94586874880531,
+          -27.987544104466895
+        ]
+      },
+      "properties": {
+        "section_index": 2,
+        "section_label": "section_2",
+        "time_utc": "2016-01-11T00:00:00Z",
+        "distant_deg": 12.546352868972924,
+        "moon_altitude_deg": 10.791715920477996,
+        "point_role": "lat1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.39764854388085,
+          68.74125293162648
+        ]
+      },
+      "properties": {
+        "section_index": 3,
+        "section_label": "section_3",
+        "time_utc": "2016-01-11T06:00:00Z",
+        "distant_deg": 15.573280039465967,
+        "moon_altitude_deg": 13.813303347910072,
+        "point_role": "lat2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.20663171463144,
+          15.477101387509837
+        ]
+      },
+      "properties": {
+        "section_index": 3,
+        "section_label": "section_3",
+        "time_utc": "2016-01-11T06:00:00Z",
+        "distant_deg": 15.573280039465967,
+        "moon_altitude_deg": 13.813303347910072,
+        "point_role": "lat0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.95736939565052,
+          -37.7870501566068
+        ]
+      },
+      "properties": {
+        "section_index": 3,
+        "section_label": "section_3",
+        "time_utc": "2016-01-11T06:00:00Z",
+        "distant_deg": 15.573280039465967,
+        "moon_altitude_deg": 13.813303347910072,
+        "point_role": "lat1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.438016777267791,
+          68.91354193574271
+        ]
+      },
+      "properties": {
+        "section_index": 4,
+        "section_label": "section_4",
+        "time_utc": "2016-01-11T12:00:00Z",
+        "distant_deg": 18.671841694121174,
+        "moon_altitude_deg": 16.915463907856306,
+        "point_role": "lat2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.54019174689688,
+          12.419212785003616
+        ]
+      },
+      "properties": {
+        "section_index": 4,
+        "section_label": "section_4",
+        "time_utc": "2016-01-11T12:00:00Z",
+        "distant_deg": 18.671841694121174,
+        "moon_altitude_deg": 16.915463907856306,
+        "point_role": "lat0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.93524075564625,
+          -44.07511636573548
+        ]
+      },
+      "properties": {
+        "section_index": 4,
+        "section_label": "section_4",
+        "time_utc": "2016-01-11T12:00:00Z",
+        "distant_deg": 18.671841694121174,
+        "moon_altitude_deg": 16.915463907856306,
+        "point_role": "lat1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.93642725896427,
+          68.98755989728015
+        ]
+      },
+      "properties": {
+        "section_index": 5,
+        "section_label": "section_5",
+        "time_utc": "2016-01-11T18:00:00Z",
+        "distant_deg": 21.816355751080515,
+        "moon_altitude_deg": 20.070079603158653,
+        "point_role": "lat2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5463994800800265,
+          10.300008314786961
+        ]
+      },
+      "properties": {
+        "section_index": 5,
+        "section_label": "section_5",
+        "time_utc": "2016-01-11T18:00:00Z",
+        "distant_deg": 21.816355751080515,
+        "moon_altitude_deg": 20.070079603158653,
+        "point_role": "lat0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.063700112516358,
+          -48.38754326770623
+        ]
+      },
+      "properties": {
+        "section_index": 5,
+        "section_label": "section_5",
+        "time_utc": "2016-01-11T18:00:00Z",
+        "distant_deg": 21.816355751080515,
+        "moon_altitude_deg": 20.070079603158653,
+        "point_role": "lat1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.568889861866637,
+            63.749820109987176
+          ],
+          [
+            40.78741926335408,
+            35.22830184936898
+          ],
+          [
+            54.412315397391126,
+            6.706783588750782
+          ]
+        ]
+      },
+      "properties": {
+        "section_index": 0,
+        "section_label": "first_visibility",
+        "time_utc": "2016-01-10T14:21:28.310662Z",
+        "distant_deg": 8.000045033176244,
+        "moon_altitude_deg": 6.284582748208211,
+        "geometry_role": "section_triplet_line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -62.75446224169957,
+            66.78083241367366
+          ],
+          [
+            -9.664497858713048,
+            27.845431675038498
+          ],
+          [
+            7.0746704864816365,
+            -11.089969063596673
+          ]
+        ]
+      },
+      "properties": {
+        "section_index": 1,
+        "section_label": "section_1",
+        "time_utc": "2016-01-10T18:00:00Z",
+        "distant_deg": 9.646386609218778,
+        "moon_altitude_deg": 7.910488268129596,
+        "geometry_role": "section_triplet_line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -164.22265609071053,
+            68.28346218411006
+          ],
+          [
+            -95.89794660212425,
+            20.147959039821586
+          ],
+          [
+            -74.94586874880531,
+            -27.987544104466895
+          ]
+        ]
+      },
+      "properties": {
+        "section_index": 2,
+        "section_label": "section_2",
+        "time_utc": "2016-01-11T00:00:00Z",
+        "distant_deg": 12.546352868972924,
+        "moon_altitude_deg": 10.791715920477996,
+        "geometry_role": "section_triplet_line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.39764854388085,
+            68.74125293162648
+          ],
+          [
+            176.20663171463144,
+            15.477101387509837
+          ],
+          [
+            -158.95736939565052,
+            -37.7870501566068
+          ]
+        ]
+      },
+      "properties": {
+        "section_index": 3,
+        "section_label": "section_3",
+        "time_utc": "2016-01-11T06:00:00Z",
+        "distant_deg": 15.573280039465967,
+        "moon_altitude_deg": 13.813303347910072,
+        "geometry_role": "section_triplet_line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.438016777267791,
+            68.91354193574271
+          ],
+          [
+            87.54019174689688,
+            12.419212785003616
+          ],
+          [
+            115.93524075564625,
+            -44.07511636573548
+          ]
+        ]
+      },
+      "properties": {
+        "section_index": 4,
+        "section_label": "section_4",
+        "time_utc": "2016-01-11T12:00:00Z",
+        "distant_deg": 18.671841694121174,
+        "moon_altitude_deg": 16.915463907856306,
+        "geometry_role": "section_triplet_line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -86.93642725896427,
+            68.98755989728015
+          ],
+          [
+            -1.5463994800800265,
+            10.300008314786961
+          ],
+          [
+            30.063700112516358,
+            -48.38754326770623
+          ]
+        ]
+      },
+      "properties": {
+        "section_index": 5,
+        "section_label": "section_5",
+        "time_utc": "2016-01-11T18:00:00Z",
+        "distant_deg": 21.816355751080515,
+        "moon_altitude_deg": 20.070079603158653,
+        "geometry_role": "section_triplet_line"
+      }
+    }
+  ],
+  "properties": {
+    "section_count": 6
+  }
+}
